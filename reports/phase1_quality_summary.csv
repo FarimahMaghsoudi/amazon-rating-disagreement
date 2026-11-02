@@ -1,0 +1,7 @@
+category,source,records,nonempty_lines,malformed_lines,invalid_rating,invalid_timestamp,invalid_helpful_vote,unexpected_verified_type,unexpected_images_type,nonstring_review_text,short_text_under_5_words,long_text_1000_plus_words,potential_duplicate_reviews,repeated_parent_asin,invalid_price,unparseable_price,invalid_average_rating,invalid_rating_number
+All_Beauty,reviews,701528,701528,0,0,0,0,0,0,0,94864,48,7276,0,0,0,0,0
+All_Beauty,metadata,112590,112590,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Health_and_Personal_Care,reviews,494121,494121,0,0,0,0,0,0,0,67114,63,5131,0,0,0,0,0
+Health_and_Personal_Care,metadata,60293,60293,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Appliances,reviews,2128605,2128605,0,0,0,0,0,0,0,351164,307,22657,0,0,0,0,0
+Appliances,metadata,94327,94327,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
