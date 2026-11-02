@@ -1,0 +1,47 @@
+[
+    {
+        "category": "All_Beauty",
+        "total_reviews": 701528,
+        "unique_products": 112565,
+        "unique_users": 631986,
+        "metadata_records": 112590,
+        "mean_rating": 3.9602453501499584,
+        "rating_distribution": {
+            "1": 102080,
+            "2": 43034,
+            "3": 56307,
+            "4": 79381,
+            "5": 420726
+        }
+    },
+    {
+        "category": "Health_and_Personal_Care",
+        "total_reviews": 494121,
+        "unique_products": 60274,
+        "unique_users": 461656,
+        "metadata_records": 60293,
+        "mean_rating": 3.9965231188312176,
+        "rating_distribution": {
+            "1": 69564,
+            "2": 28895,
+            "3": 36949,
+            "4": 57000,
+            "5": 301713
+        }
+    },
+    {
+        "category": "Appliances",
+        "total_reviews": 2128605,
+        "unique_products": 94319,
+        "unique_users": 1755732,
+        "metadata_records": 94327,
+        "mean_rating": 4.221502345432807,
+        "rating_distribution": {
+            "1": 250453,
+            "2": 79664,
+            "3": 104047,
+            "4": 208216,
+            "5": 1486225
+        }
+    }
+]
