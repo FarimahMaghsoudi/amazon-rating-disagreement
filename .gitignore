@@ -218,3 +218,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Amazon datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated datasets
+data/processed/*
+!data/processed/.gitkeep
+
+# Large raw data files
+*.jsonl
+*.jsonl.gz
+
+# Local environment
+.env
+.venv/
