@@ -1,0 +1,4 @@
+category,total_reviews,unique_products,products_with_20_reviews,products_with_positive_and_negative,products_with_1_and_5_stars,eligible_for_aspect_analysis,skipped_reviews
+All_Beauty,701528,112565,6044,33624,25720,3445,0
+Health_and_Personal_Care,494121,60274,4199,18941,14823,2492,0
+Appliances,2128605,94319,14640,35320,30697,8967,0
