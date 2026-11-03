@@ -1,0 +1,4 @@
+category,total_reviews,first_review_utc,last_review_utc,invalid_timestamp,non_ascii_reviews,non_ascii_pct,non_latin_reviews,non_latin_pct,control_character_reviews,empty_text,language_sample_size
+All_Beauty,701528,2000-11-01,2023-09-09,0,104030,14.83,40,0.01,4,841,1000
+Health_and_Personal_Care,494121,2001-02-05,2023-09-11,0,53358,10.8,49,0.01,5,391,1000
+Appliances,2128605,2000-10-23,2023-09-12,0,183397,8.62,179,0.01,21,3085,1000

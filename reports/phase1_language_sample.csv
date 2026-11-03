@@ -1,0 +1,7 @@
+category,language,sampled_reviews,sample_pct
+All_Beauty,en,995,99.5
+All_Beauty,es,5,0.5
+Health_and_Personal_Care,en,998,99.8
+Health_and_Personal_Care,es,2,0.2
+Appliances,en,997,99.7
+Appliances,es,3,0.3
