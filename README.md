@@ -159,29 +159,87 @@ python src/11_temporal_language_audit.py
 داده‌ها از مجموعه عمومی Amazon Reviews’23 دریافت می‌شوند. شرایط استفاده و انتشار مجدد باید مطابق شرایط منبع اصلی رعایت شود. داده‌های خام و اطلاعات شناسایی‌کننده کاربران در مخزن عمومی بازنشر نمی‌شوند. یافته‌ها فقط در محدوده داده‌های بررسی‌شده و با ذکر محدودیت‌های نمونه‌گیری و سوگیری گزارش می‌شوند.
 
 
-## Phase 2 — Data Preparation and Pattern Discovery
+## ۱۰. فاز دوم: آماده‌سازی داده، مهندسی ویژگی و کشف الگو
 
-### Step 1: Input Preflight
+### ۱۰.۱. بررسی اولیه فایل‌های ورودی
 
-The first step verifies that the six Amazon Reviews'23
-input files are accessible and compatible with the
-expected JSONL structure.
+در نخستین مرحله فاز دوم، دسترسی به فایل‌های خام و
+اعتبار ساختاری اولیه آن‌ها بررسی شد.
 
-Input data:
+این بررسی برای اطمینان از وجود فایل‌های موردنیاز،
+فیلدهای ضروری و معتبر بودن امتیازها انجام شده است.
+
+**داده‌های مورد بررسی:**
+
 - All_Beauty
 - Health_and_Personal_Care
 - Appliances
 
-For each category, both Reviews and Metadata are checked.
+برای هر دسته، دو فایل Reviews و Metadata بررسی شد.
 
-Run:
-`python src/phase2_01_check_inputs.py`
+**اسکریپت اجرا:**
 
-The script checks up to 1,000 nonempty records from
-each file and creates:
+`src/phase2_01_check_inputs.py`
+
+**دستور اجرا:**
+
+```powershell
+python src/phase2_01_check_inputs.py
+```
+
+**نتایج:**
+
+- هر شش فایل ورودی با موفقیت شناسایی شدند.
+- از هر فایل ۱۰۰۰ رکورد ابتدایی غیرخالی بررسی شد.
+- مجموعاً ۶۰۰۰ رکورد مورد بررسی قرار گرفت.
+- در رکوردهای بررسی‌شده، هیچ مقدار گمشده‌ای در
+  فیلدهای ضروری شناسایی نشد.
+- هیچ امتیاز نامعتبری شناسایی نشد.
+- مقادیر گمشده قابل‌توجهی در ویژگی قیمت مشاهده شد.
+- در این مرحله هیچ رکوردی حذف یا اصلاح نشد.
+
+**خروجی:**
+
 `reports/phase2/input_preflight.json`
 
-This is a preliminary input validation, not a
-representative sample or full data-quality audit.
+**محدودیت:**
 
-Raw data is not modified.
+این بررسی فقط شامل رکوردهای ابتدایی فایل‌ها بوده و
+نمونه‌گیری تصادفی یا ممیزی کامل کیفیت داده‌ها نیست.
+بنابراین نتایج آن به کل مجموعه‌داده تعمیم داده نمی‌شوند.
+
+گزارش فارسی مراحل فاز دوم در فایل
+`reports/phase2_draft.md` نگهداری خواهد شد.
+### ۱۰.۲. اعتبارسنجی نمونه متنی فاز اول
+
+پیش از شروع استخراج ویژگی‌های متنی، سازگاری نمونه تولیدشده در فاز اول با گزارش‌های نمونه‌گیری بررسی شد.
+
+**اسکریپت:**
+
+`src/phase2_02_audit_sample.py`
+
+**دستور اجرا:**
+
+`python src/phase2_02_audit_sample.py`
+
+**فایل‌های ورودی:**
+
+- `data/processed/phase1_text_sample.csv`
+- `reports/phase1_selected_products.csv`
+- `reports/phase1_sampling_summary.csv`
+
+**نتایج:**
+
+- تعداد نقدهای نمونه: ۱۲٬۲۲۶
+- تعداد محصولات نمونه: ۹۰۰
+- محصولات دارای نقد مثبت و منفی: ۷۱۱
+- درصد محصولات دارای هر دو گروه: ۷۹٪
+- نتیجه پنج کنترل اعتبارسنجی: موفق (`PASS`)
+
+این مرحله فقط سازگاری نمونه را بررسی می‌کند و هیچ تغییری در داده‌های اصلی ایجاد نمی‌کند.
+
+**خروجی:**
+
+`reports/phase2/sample_audit.json`
+
+**محدودیت:** نمونه فاز اول هدفمند است و نتایج آن بدون بررسی تکمیلی به کل مجموعه‌داده تعمیم داده نمی‌شوند.

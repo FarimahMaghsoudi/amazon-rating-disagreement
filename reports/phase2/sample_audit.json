@@ -1,0 +1,37 @@
+{
+  "purpose": "phase2_phase1_sample_audit",
+  "source": "exploratory, deliberately selected Phase 1 sample",
+  "total_reviews": 12226,
+  "sampled_products": 900,
+  "selected_products_in_report": 900,
+  "by_category": {
+    "All_Beauty": 3976,
+    "Appliances": 4114,
+    "Health_and_Personal_Care": 4136
+  },
+  "by_selection_group": {
+    "high": 9514,
+    "low": 2712
+  },
+  "by_rating_group": {
+    "negative": 3938,
+    "neutral": 1670,
+    "positive": 6618
+  },
+  "products_with_both_positive_and_negative_reviews": 711,
+  "reviews_under_20_words": 0,
+  "candidate_duplicates": 86,
+  "checks": {
+    "sample_matches_phase1_summary": true,
+    "reviews_match_selected_products": true,
+    "selected_product_keys_unique": true,
+    "rating_groups_match_ratings": true,
+    "sample_respects_20_word_filter": true
+  },
+  "limitations": [
+    "Sample is deliberately selected using product rating disagreement.",
+    "Reviews shorter than 20 words were excluded in Phase 1.",
+    "Use for exploratory analysis, not an unbiased final test set.",
+    "Candidate duplicates require manual/record-level investigation."
+  ]
+}
