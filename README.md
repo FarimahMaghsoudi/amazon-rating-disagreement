@@ -157,3 +157,31 @@ python src/11_temporal_language_audit.py
 ## ۹. یادداشت حقوقی و اخلاقی
 
 داده‌ها از مجموعه عمومی Amazon Reviews’23 دریافت می‌شوند. شرایط استفاده و انتشار مجدد باید مطابق شرایط منبع اصلی رعایت شود. داده‌های خام و اطلاعات شناسایی‌کننده کاربران در مخزن عمومی بازنشر نمی‌شوند. یافته‌ها فقط در محدوده داده‌های بررسی‌شده و با ذکر محدودیت‌های نمونه‌گیری و سوگیری گزارش می‌شوند.
+
+
+## Phase 2 — Data Preparation and Pattern Discovery
+
+### Step 1: Input Preflight
+
+The first step verifies that the six Amazon Reviews'23
+input files are accessible and compatible with the
+expected JSONL structure.
+
+Input data:
+- All_Beauty
+- Health_and_Personal_Care
+- Appliances
+
+For each category, both Reviews and Metadata are checked.
+
+Run:
+`python src/phase2_01_check_inputs.py`
+
+The script checks up to 1,000 nonempty records from
+each file and creates:
+`reports/phase2/input_preflight.json`
+
+This is a preliminary input validation, not a
+representative sample or full data-quality audit.
+
+Raw data is not modified.

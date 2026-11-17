@@ -1,0 +1,107 @@
+{
+  "purpose": "phase2_input_preflight",
+  "sample_rows_per_file": 1000,
+  "warning": "First N nonempty rows only; NOT a random or full-dataset quality audit.",
+  "files": [
+    {
+      "file": "All_Beauty.jsonl",
+      "type": "reviews",
+      "file_size_bytes": 326611506,
+      "rows_checked": 1000,
+      "missing_required": {
+        "parent_asin": 0,
+        "rating": 0
+      },
+      "missing_optional": {
+        "text": 0,
+        "timestamp": 0,
+        "asin": 0
+      },
+      "invalid_rating_count": 0,
+      "sample_only": true
+    },
+    {
+      "file": "meta_All_Beauty.jsonl",
+      "type": "metadata",
+      "file_size_bytes": 212990142,
+      "rows_checked": 1000,
+      "missing_required": {
+        "parent_asin": 0
+      },
+      "missing_optional": {
+        "title": 0,
+        "price": 799,
+        "images": 0
+      },
+      "invalid_rating_count": 0,
+      "sample_only": true
+    },
+    {
+      "file": "Health_and_Personal_Care.jsonl",
+      "type": "reviews",
+      "file_size_bytes": 226990293,
+      "rows_checked": 1000,
+      "missing_required": {
+        "parent_asin": 0,
+        "rating": 0
+      },
+      "missing_optional": {
+        "text": 0,
+        "timestamp": 0,
+        "asin": 0
+      },
+      "invalid_rating_count": 0,
+      "sample_only": true
+    },
+    {
+      "file": "meta_Health_and_Personal_Care.jsonl",
+      "type": "metadata",
+      "file_size_bytes": 118005874,
+      "rows_checked": 1000,
+      "missing_required": {
+        "parent_asin": 0
+      },
+      "missing_optional": {
+        "title": 0,
+        "price": 782,
+        "images": 0
+      },
+      "invalid_rating_count": 0,
+      "sample_only": true
+    },
+    {
+      "file": "Appliances.jsonl",
+      "type": "reviews",
+      "file_size_bytes": 929451412,
+      "rows_checked": 1000,
+      "missing_required": {
+        "parent_asin": 0,
+        "rating": 0
+      },
+      "missing_optional": {
+        "text": 0,
+        "timestamp": 0,
+        "asin": 0
+      },
+      "invalid_rating_count": 0,
+      "sample_only": true
+    },
+    {
+      "file": "meta_Appliances.jsonl",
+      "type": "metadata",
+      "file_size_bytes": 285298475,
+      "rows_checked": 1000,
+      "missing_required": {
+        "parent_asin": 0
+      },
+      "missing_optional": {
+        "title": 1,
+        "price": 435,
+        "images": 0
+      },
+      "invalid_rating_count": 0,
+      "sample_only": true
+    }
+  ],
+  "status": "ok"
+}
