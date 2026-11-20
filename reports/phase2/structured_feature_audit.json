@@ -1,0 +1,67 @@
+{
+  "step": "phase2_04_structured_features",
+  "input_rows": 12226,
+  "output_rows": 12226,
+  "sampled_products": 900,
+  "products_without_metadata": 0,
+  "duplicate_metadata_records_for_selected_products": {
+    "All_Beauty": 0,
+    "Health_and_Personal_Care": 0,
+    "Appliances": 0
+  },
+  "invalid_or_future_timestamps": 0,
+  "invalid_or_missing_helpful_votes": 0,
+  "unknown_verified_purchase": 0,
+  "review_word_count_median": 40.0,
+  "by_category": {
+    "All_Beauty": {
+      "reviews": 3976,
+      "sampled_products": 300,
+      "products_with_metadata": 300,
+      "products_missing_price": 210,
+      "product_price_missing_pct": 70.0
+    },
+    "Health_and_Personal_Care": {
+      "reviews": 4136,
+      "sampled_products": 300,
+      "products_with_metadata": 300,
+      "products_missing_price": 209,
+      "product_price_missing_pct": 69.67
+    },
+    "Appliances": {
+      "reviews": 4114,
+      "sampled_products": 300,
+      "products_with_metadata": 300,
+      "products_missing_price": 91,
+      "product_price_missing_pct": 30.33
+    }
+  },
+  "engineered_columns": [
+    "review_word_count",
+    "review_title_word_count",
+    "review_year",
+    "review_month",
+    "review_age_days",
+    "helpful_votes",
+    "verified_purchase_flag",
+    "product_price",
+    "price_missing",
+    "product_features_count",
+    "product_features_missing",
+    "product_description_word_count",
+    "product_description_missing",
+    "product_title_word_count",
+    "metadata_found"
+  ],
+  "policies": {
+    "reference_date_utc": "2024-01-01 00:00:00+00:00",
+    "raw_reviews_unchanged": true,
+    "rows_removed": 0,
+    "missing_price_imputed": false,
+    "scaling_fitted": false,
+    "tfidf_fitted": false,
+    "rating_and_selection_group_are_not_predictor_features": true,
+    "helpful_votes_descriptive_only_until_prediction_time_defined": true,
+    "metadata_duplicates_keep_first_and_flag": true
+  }
+}
