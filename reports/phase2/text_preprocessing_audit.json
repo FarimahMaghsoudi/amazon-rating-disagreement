@@ -1,0 +1,45 @@
+{
+  "step": "phase2_03_text_preparation",
+  "input": "data/processed/phase1_text_sample.csv",
+  "output": "data/processed/phase2_text_prepared.csv",
+  "input_rows": 12226,
+  "output_rows": 12226,
+  "unique_products": 900,
+  "empty_prepared_text": 0,
+  "under_20_words_after_preparation": 0,
+  "text_changed_rows": 0,
+  "duplicate_candidate_rows": 160,
+  "redundant_signature_rows": 86,
+  "by_category": {
+    "All_Beauty": {
+      "rows": 3976,
+      "empty_prepared_text": 0,
+      "duplicate_candidate_rows": 54
+    },
+    "Appliances": {
+      "rows": 4114,
+      "empty_prepared_text": 0,
+      "duplicate_candidate_rows": 59
+    },
+    "Health_and_Personal_Care": {
+      "rows": 4136,
+      "empty_prepared_text": 0,
+      "duplicate_candidate_rows": 47
+    }
+  },
+  "policy": {
+    "phase1_text_preserved": true,
+    "rows_removed": 0,
+    "unicode_normalization": "NFC",
+    "whitespace_normalization": true,
+    "stopwords_removed": false,
+    "negation_words_removed": false,
+    "duplicates_deleted": false
+  },
+  "limitations": [
+    "The sample is exploratory, not a test set.",
+    "Phase 1 already performed light HTML cleaning.",
+    "Duplicate signatures are not definitive duplicates.",
+    "No TF-IDF vocabulary was fitted."
+  ]
+}
