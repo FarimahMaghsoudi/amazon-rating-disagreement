@@ -1,0 +1,83 @@
+{
+  "step": "phase2_09_kmeans_stability",
+  "source_csv_sha256": "ef6688db2f93adc48d24aceea811fe136b7141dc86b401849cee54e2e6996474",
+  "reviews": 12226,
+  "representations": [
+    "baseline",
+    "filtered"
+  ],
+  "k": 10,
+  "n_init": 5,
+  "reference_seed": 42,
+  "full_data_alternative_seeds": [
+    7,
+    21,
+    99
+  ],
+  "anchor_seed": 2026,
+  "anchor_size": 1000,
+  "train_pool_size": 11226,
+  "subsample_fraction_of_train_pool": 0.8,
+  "subsample_train_size": 8981,
+  "subsample_seeds": [
+    7,
+    21,
+    99
+  ],
+  "subsample_kmeans_init_seed_fixed": 42,
+  "metric": "adjusted_rand_score (ARI)",
+  "labels_used_for_fitting": false,
+  "summary": {
+    "baseline": {
+      "seed_vs_step8_reference_ari": {
+        "mean": 0.58416,
+        "min": 0.46456,
+        "max": 0.6711
+      },
+      "full_seed_pairwise_ari": {
+        "mean": 0.55724,
+        "min": 0.44933,
+        "max": 0.69095
+      },
+      "subsample_anchor_ari": {
+        "mean": 0.60927,
+        "min": 0.46801,
+        "max": 0.68112
+      }
+    },
+    "filtered": {
+      "seed_vs_step8_reference_ari": {
+        "mean": 0.47609,
+        "min": 0.41927,
+        "max": 0.51773
+      },
+      "full_seed_pairwise_ari": {
+        "mean": 0.46079,
+        "min": 0.3569,
+        "max": 0.51773
+      },
+      "subsample_anchor_ari": {
+        "mean": 0.50459,
+        "min": 0.46469,
+        "max": 0.54484
+      }
+    }
+  },
+  "outputs": {
+    "seed_results": "reports/phase2/clustering_stability_k10_seeds.csv",
+    "seed_pairwise": "reports/phase2/clustering_stability_k10_pairwise.csv",
+    "subsample_results": "reports/phase2/clustering_stability_k10_subsamples.csv",
+    "seed_figure": "figures/phase2/clustering_stability_k10_seeds.png",
+    "subsample_figure": "figures/phase2/clustering_stability_k10_subsamples.png",
+    "audit": "reports/phase2/clustering_stability_k10_audit.json"
+  },
+  "limitations": [
+    "ARI measures partition agreement, not semantic validity.",
+    "High ARI does not resolve low Silhouette.",
+    "Only k=10 is assessed by default.",
+    "The anchor is excluded from K-Means training, but TF-IDF/LSA used the full exploratory sample.",
+    "Seed and subsample experiments have different reference partitions.",
+    "The exploratory sample may contain duplicate candidates.",
+    "Within-product effects and cross-category generalization are not tested here."
+  ]
+}

@@ -519,3 +519,47 @@ python src/phase2_01_check_inputs.py
 - `data/processed/phase2_cluster_assignments.csv`
 
 **وضعیت:** بازنمایی Filtered با ۱۰ خوشه یک نامزد بررسی پایداری است و هنوز مدل نهایی انتخاب نشده است.
+### ۱۰.۹. ارزیابی پایداری خوشه‌بندی K-Means
+
+در قدم نهم فاز دوم، پایداری خوشه‌بندی در برابر تغییر مقداردهی اولیه و تغییر زیرنمونه‌های آموزشی بررسی شد.
+
+**اسکریپت:**
+
+`src/phase2_09_cluster_stability.py`
+
+**دستور اجرا:**
+
+`python src/phase2_09_cluster_stability.py`
+
+**روش:**
+
+- مقایسه بازنمایی‌های Baseline و Filtered
+- تعداد خوشه: ۱۰
+- تعداد مؤلفه‌های LSA: ۱۰۰
+- ارزیابی تغییر Seed با مقادیر ۷، ۲۱ و ۹۹
+- ارزیابی زیرنمونه‌گیری ۸۰درصدی
+- استفاده از مجموعه ثابت ۱۰۰۰ نقدی برای مقایسه تقسیم‌بندی‌های زیرنمونه‌ای
+- استفاده از معیار Adjusted Rand Index یا ARI
+
+**نتایج اصلی:**
+
+| شاخص | Baseline | Filtered |
+|---|---:|---:|
+| میانگین ARI تغییر Seed | ۰٫۵۸۴۱۶ | ۰٫۴۷۶۰۹ |
+| میانگین ARI زیرنمونه‌گیری | ۰٫۶۰۹۲۷ | ۰٫۵۰۴۵۹ |
+| میانگین ARI جفت‌به‌جفت | ۰٫۵۵۷۲۴ | ۰٫۴۶۰۷۹ |
+
+بازنمایی Baseline در میانگین آزمایش‌های انجام‌شده، توافق بیشتری میان تقسیم‌بندی‌ها نشان داد.
+
+بااین‌حال، هر دو بازنمایی نسبت به شرایط اجرا حساس بودند و مقادیر پایین Silhouette از قدم هشتم همچنان محدودیت مهمی محسوب می‌شوند.
+
+**خروجی‌ها:**
+
+- `reports/phase2/clustering_stability_k10_audit.json`
+- `reports/phase2/clustering_stability_k10_seeds.csv`
+- `reports/phase2/clustering_stability_k10_pairwise.csv`
+- `reports/phase2/clustering_stability_k10_subsamples.csv`
+- `figures/phase2/clustering_stability_k10_seeds.png`
+- `figures/phase2/clustering_stability_k10_subsamples.png`
+
+**وضعیت:** هنوز هیچ مدل نهایی انتخاب نشده است. برای پاسخ به سؤال پژوهش باید ارتباط الگوهای متنی با اختلاف امتیازها در سطح محصول بررسی شود.

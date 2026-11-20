@@ -1,0 +1,7 @@
+representation,subsample_seed,ari,anchor_reviews,subsample_train_reviews,pool_reference_train_reviews,fixed_kmeans_seed
+baseline,7,0.67869,1000,8981,11226,42
+baseline,21,0.46801,1000,8981,11226,42
+baseline,99,0.68112,1000,8981,11226,42
+filtered,7,0.46469,1000,8981,11226,42
+filtered,21,0.54484,1000,8981,11226,42
+filtered,99,0.50425,1000,8981,11226,42

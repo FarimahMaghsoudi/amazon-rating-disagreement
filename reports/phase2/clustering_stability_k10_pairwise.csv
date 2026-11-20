@@ -1,0 +1,13 @@
+representation,seed_left,seed_right,ari
+baseline,7,21,0.44933
+baseline,7,42,0.6711
+baseline,7,99,0.69095
+baseline,21,42,0.46456
+baseline,21,99,0.45066
+baseline,42,99,0.61681
+filtered,7,21,0.47901
+filtered,7,42,0.51773
+filtered,7,99,0.50057
+filtered,21,42,0.41927
+filtered,21,99,0.3569
+filtered,42,99,0.49128

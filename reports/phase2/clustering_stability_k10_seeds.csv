@@ -1,0 +1,7 @@
+representation,seed,ari,reference_seed,reviews_compared
+baseline,7,0.6711,42,12226
+baseline,21,0.46456,42,12226
+baseline,99,0.61681,42,12226
+filtered,7,0.51773,42,12226
+filtered,21,0.41927,42,12226
+filtered,99,0.49128,42,12226
