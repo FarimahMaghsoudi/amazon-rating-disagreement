@@ -1,0 +1,10 @@
+aspect,definition,regex
+performance,Reported functionality or effectiveness,\b(?:work|works|worked|working|function(?:s|ed|ing|al|ality)?|perform(?:s|ed|ing|ance)?|effective(?:ness|ly)?|does the job|did the job)\b
+quality_material,"Construction, defects, material or quality",\b(?:quality|material(?:s)?|construction|build quality|sturd(?:y|iness)|flimsy|defect(?:ive|s)?|poorly made|well made|cheaply made|fabric|plastic|metal)\b
+durability,"Longevity, breakage and reliability",\b(?:durab(?:le|ility)|reliab(?:le|ility)|broke|broken|breaks?|breaking|lasts|lasted|lasting|long[- ]lasting|wear(?:s|ing)? out|fell apart|stopped working)\b
+ease_of_use,"Ease, complexity, installation and instructions",\b(?:easy to (?:use|install|apply|clean|operate)|difficult to (?:use|install|apply|clean|operate)|ease of use|user[- ]friendly|simple to (?:use|install|apply|clean|operate)|installation|install(?:ed|ing)?|setup|set up|instructions?|complicated|convenien(?:t|ce))\b
+price_value,"Price, perceived value and affordability",\b(?:price|priced|pricing|cost(?:s|ly)?|expensive|cheap|affordab(?:le|ility)|value|worth|overpriced|money|budget)\b
+packaging_delivery,Packaging and delivery experience,\b(?:packag(?:e|es|ed|ing)|shipping|shipped|deliver(?:y|ed)|arrived|arrival|box(?:es|ed)?|unboxed|sealed|seal|damaged during shipping)\b
+fit_compatibility,"Fit, size, replacement and compatibility",\b(?:fit|fits|fitting|compatible|compatibility|size|sizing|too big|too small|replacement|replac(?:e|ed|ing)|adapter|adaptor)\b
+comfort_sensory,"Comfort, texture, scent and bodily reactions",\b(?:comfort(?:able|ably)?|uncomfortab(?:le|ly)|soft|rough|smooth|sticky|greasy|texture|scent(?:ed)?|fragrance|smell(?:s|ed|ing)?|odor|odour|perfume|itch(?:y|ing)?|irritat(?:e|ed|ion)|burning|rash)\b
+service_returns,"Seller support, refunds, returns and warranty",\b(?:customer service|customer support|seller|vendor|refund(?:ed)?|return(?:ed|ing|s)?|warranty|exchange(?:d)?|support team|contact(?:ed|ing)? (?:the )?(?:seller|support))\b

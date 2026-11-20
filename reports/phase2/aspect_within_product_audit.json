@@ -1,0 +1,74 @@
+{
+  "step": "phase2_10_within_product_aspects",
+  "source_sha256": "ef6688db2f93adc48d24aceea811fe136b7141dc86b401849cee54e2e6996474",
+  "reviews_total": 12226,
+  "products_total": 900,
+  "products_total_by_category": {
+    "All_Beauty": 300,
+    "Health_and_Personal_Care": 300,
+    "Appliances": 300
+  },
+  "products_eligible_min_1_positive_and_1_negative": 711,
+  "eligible_by_category": {
+    "All_Beauty": 228,
+    "Health_and_Personal_Care": 238,
+    "Appliances": 245
+  },
+  "products_excluded_no_pos_or_no_neg": 189,
+  "total_neutral_reviews_excluded_from_pairs": 1670,
+  "reviews_without_any_detected_aspect": 2860,
+  "duplicate_candidate_rows_preserved": 160,
+  "aspects": [
+    "performance",
+    "quality_material",
+    "durability",
+    "ease_of_use",
+    "price_value",
+    "packaging_delivery",
+    "fit_compatibility",
+    "comfort_sensory",
+    "service_returns"
+  ],
+  "aspect_definition": "Binary regex mention in prepared review body; multiple aspects per review allowed.",
+  "contrast": "Mean over eligible products of [negative mention % minus positive mention %].",
+  "neutral_reviews_used_in_contrast": false,
+  "product_key": [
+    "category",
+    "parent_asin"
+  ],
+  "product_weighting": "equal per eligible product, not pooled reviews",
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 42,
+    "unit": "product",
+    "pooled_bootstrap_stratified_by_category": true,
+    "interval": "2.5th to 97.5th empirical percentiles; descriptive only"
+  },
+  "thresholds_checked": [
+    1,
+    2,
+    3
+  ],
+  "outputs": {
+    "aspect_flags": "data/processed/phase2_aspect_flags.csv",
+    "product_pairs": "data/processed/phase2_aspect_product_pairs.csv",
+    "match_examples": "data/processed/phase2_aspect_match_examples.csv",
+    "lexicon": "reports/phase2/aspect_lexicon.csv",
+    "summary": "reports/phase2/aspect_within_product_summary.csv",
+    "threshold_sensitivity": "reports/phase2/aspect_threshold_sensitivity.csv",
+    "figure": "figures/phase2/aspect_within_product_gaps.png",
+    "audit": "reports/phase2/aspect_within_product_audit.json"
+  },
+  "limitations": [
+    "Aspect detection uses a manually defined, unvalidated English keyword dictionary.",
+    "Mention is not aspect-level sentiment, satisfaction or causality.",
+    "Multiple aspects can be counted in a single review.",
+    "One-review-per-group products have noisy individual prevalence estimates.",
+    "Products and reviews were purposefully sampled; confidence intervals do not imply population representativeness.",
+    "Reservoir sample quotas cap reviews per rating group per product.",
+    "Potential duplicate signatures remain; none were silently removed.",
+    "Only review body (text_prepared) is scanned; review titles are excluded.",
+    "Cross-category patterns require separate evaluation in Step 11.",
+    "No test-set prediction or leakage-safe generalization evaluation is claimed."
+  ]
+}
