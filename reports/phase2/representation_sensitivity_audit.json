@@ -1,0 +1,95 @@
+{
+  "step": "phase2_07_representation_sensitivity",
+  "sample_role": "exploratory; not an independent test set",
+  "source_sha256": "ef6688db2f93adc48d24aceea811fe136b7141dc86b401849cee54e2e6996474",
+  "reviews": 12226,
+  "baseline_vocabulary_size": 6000,
+  "filtered_vocabulary_size": 6000,
+  "removed_general_words": [
+    "the",
+    "it",
+    "and",
+    "to",
+    "this",
+    "is",
+    "for",
+    "of",
+    "in"
+  ],
+  "negation_words_explicitly_removed": [],
+  "negation_words_in_filtered_vocabulary": [
+    "not",
+    "no",
+    "never",
+    "nor",
+    "without"
+  ],
+  "components_tested": [
+    50,
+    100
+  ],
+  "svd_seed": 42,
+  "diagnostic_sample_seed": 42,
+  "diagnostic_sample_size": 400,
+  "neighbors": 10,
+  "neighbor_overlap_definition": "Mean intersection of TF-IDF and LSA top-10 neighbors, divided by 10.",
+  "results": [
+    {
+      "representation": "baseline",
+      "components": 50,
+      "vocabulary_size": 6000,
+      "explained_variance_percent": 10.2805,
+      "neighbor_overlap_at_10_percent": 27.7,
+      "zero_projected_vectors": 0,
+      "component_1_top_terms": "the, it, and, to, this, is, my, for, of, in",
+      "embedding_file": "data/processed/phase2_lsa_baseline_k50_seed42_l2.npy"
+    },
+    {
+      "representation": "baseline",
+      "components": 100,
+      "vocabulary_size": 6000,
+      "explained_variance_percent": 16.3662,
+      "neighbor_overlap_at_10_percent": 37.47,
+      "zero_projected_vectors": 0,
+      "component_1_top_terms": "the, it, and, to, this, is, my, for, of, in",
+      "embedding_file": "data/processed/phase2_lsa_baseline_k100_seed42_l2.npy"
+    },
+    {
+      "representation": "filtered",
+      "components": 50,
+      "vocabulary_size": 6000,
+      "explained_variance_percent": 10.2457,
+      "neighbor_overlap_at_10_percent": 29.0,
+      "zero_projected_vectors": 0,
+      "component_1_top_terms": "my, not, but, was, that, on, have, with, you, so",
+      "embedding_file": "data/processed/phase2_lsa_filtered_k50_seed42_l2.npy"
+    },
+    {
+      "representation": "filtered",
+      "components": 100,
+      "vocabulary_size": 6000,
+      "explained_variance_percent": 16.453,
+      "neighbor_overlap_at_10_percent": 37.48,
+      "zero_projected_vectors": 0,
+      "component_1_top_terms": "my, not, but, was, that, on, have, with, you, so",
+      "embedding_file": "data/processed/phase2_lsa_filtered_k100_seed42_l2.npy"
+    }
+  ],
+  "outputs": {
+    "comparison": "reports/phase2/representation_sensitivity_results.csv",
+    "component_terms": "reports/phase2/representation_sensitivity_terms.csv",
+    "neighbor_plot": "figures/phase2/representation_sensitivity_neighbors.png",
+    "filtered_matrix": "data/processed/phase2_tfidf_filtered_matrix.npz",
+    "filtered_vocabulary": "data/processed/phase2_tfidf_filtered_vocabulary.csv"
+  },
+  "limitations": [
+    "Rating labels were not used in fitting.",
+    "The sample is exploratory and selected.",
+    "Overlap is not a semantic quality measure.",
+    "Each vocabulary has its own reference neighborhood.",
+    "Variance ratios across vocabularies are not directly comparable.",
+    "Clustering was not performed in this step.",
+    "Final parameters were not selected.",
+    "Cross-category generalization was not tested."
+  ]
+}

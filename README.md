@@ -430,3 +430,44 @@ python src/phase2_01_check_inputs.py
 - `figures/phase2/lsa_k50_seed42_variance.png`
 
 بازنمایی ۵۰بُعدی فعلی به‌عنوان Baseline نگهداری می‌شود. تعداد مؤلفه‌ها و اثر واژه‌های عمومی در تحلیل‌های مقایسه‌ای بعدی بررسی خواهد شد.
+### ۱۰.۷. تحلیل حساسیت بازنمایی متن
+
+در قدم هفتم فاز دوم، اثر تعداد مؤلفه‌های LSA و حذف محدود واژه‌های عمومی بر حفظ ساختار همسایگی نقدها بررسی شد.
+
+**اسکریپت:**
+
+`src/phase2_07_representation_sensitivity.py`
+
+**دستور اجرا:**
+
+`python src/phase2_07_representation_sensitivity.py`
+
+**تنظیمات آزمایش:**
+
+- دو نسخه TF-IDF: Baseline و Filtered
+- تعداد مؤلفه‌های LSA: ۵۰ و ۱۰۰
+- حذف محدود ۹ واژه عمومی در نسخه Filtered
+- حفظ واژه‌های نفی مهم
+- زیرنمونه تشخیصی: ۴۰۰ نقد
+- تعداد همسایه‌ها: ۱۰
+- Seed: برابر ۴۲
+
+**نتایج اصلی:**
+
+- Baseline، ۵۰ مؤلفه: حفظ همسایگی ۲۷٫۷۰٪
+- Baseline، ۱۰۰ مؤلفه: حفظ همسایگی ۳۷٫۴۷٪
+- Filtered، ۵۰ مؤلفه: حفظ همسایگی ۲۹٫۰۰٪
+- Filtered، ۱۰۰ مؤلفه: حفظ همسایگی ۳۷٫۴۸٪
+
+افزایش تعداد مؤلفه‌ها از ۵۰ به ۱۰۰ در هر دو بازنمایی باعث حفظ بهتر همسایگی شد.
+
+مقایسه مستقیم دو نسخه براساس این معیار محدودیت دارد؛ زیرا همسایگان مرجع برای هر نسخه از فضای TF-IDF همان نسخه استخراج شده‌اند.
+
+**خروجی‌ها:**
+
+- `reports/phase2/representation_sensitivity_audit.json`
+- `reports/phase2/representation_sensitivity_results.csv`
+- `reports/phase2/representation_sensitivity_terms.csv`
+- `figures/phase2/representation_sensitivity_neighbors.png`
+
+**نتیجه:** هیچ بازنمایی به‌عنوان گزینه نهایی انتخاب نشده است. انتخاب نهایی پس از ارزیابی خوشه‌بندی و پایداری انجام خواهد شد.

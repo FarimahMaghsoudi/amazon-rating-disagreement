@@ -1,0 +1,5 @@
+representation,components,vocabulary_size,explained_variance_percent,neighbor_overlap_at_10_percent,zero_projected_vectors,component_1_top_terms,embedding_file
+baseline,50,6000,10.2805,27.7,0,"the, it, and, to, this, is, my, for, of, in",data/processed/phase2_lsa_baseline_k50_seed42_l2.npy
+baseline,100,6000,16.3662,37.47,0,"the, it, and, to, this, is, my, for, of, in",data/processed/phase2_lsa_baseline_k100_seed42_l2.npy
+filtered,50,6000,10.2457,29.0,0,"my, not, but, was, that, on, have, with, you, so",data/processed/phase2_lsa_filtered_k50_seed42_l2.npy
+filtered,100,6000,16.453,37.48,0,"my, not, but, was, that, on, have, with, you, so",data/processed/phase2_lsa_filtered_k100_seed42_l2.npy
