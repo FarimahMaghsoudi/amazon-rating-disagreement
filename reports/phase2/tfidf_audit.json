@@ -1,0 +1,100 @@
+{
+  "step": "phase2_05_tfidf_exploratory",
+  "input": "data/processed/phase2_structured_features.csv",
+  "input_sha256": "ef6688db2f93adc48d24aceea811fe136b7141dc86b401849cee54e2e6996474",
+  "sample_role": "exploratory; not a held-out test set",
+  "reviews": 12226,
+  "features": 6000,
+  "nonzero_values": 672147,
+  "density_percent": 0.9163,
+  "sparsity_percent": 99.0837,
+  "zero_vectors": 0,
+  "median_nonzero_terms_per_review": 43.0,
+  "parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_df": 0.95,
+    "max_features": 6000,
+    "lowercase": true,
+    "sublinear_tf": true,
+    "smooth_idf": true,
+    "norm": "l2",
+    "stop_words": null,
+    "dtype": "float32"
+  },
+  "by_category": {
+    "All_Beauty": {
+      "reviews": 3976,
+      "top_terms": [
+        "it",
+        "the",
+        "and",
+        "to",
+        "my",
+        "this",
+        "for",
+        "is",
+        "hair",
+        "but"
+      ]
+    },
+    "Appliances": {
+      "reviews": 4114,
+      "top_terms": [
+        "the",
+        "to",
+        "it",
+        "and",
+        "this",
+        "in",
+        "was",
+        "of",
+        "is",
+        "for"
+      ]
+    },
+    "Health_and_Personal_Care": {
+      "reviews": 4136,
+      "top_terms": [
+        "the",
+        "it",
+        "and",
+        "to",
+        "this",
+        "my",
+        "is",
+        "for",
+        "of",
+        "in"
+      ]
+    }
+  },
+  "top_terms_global": [
+    "the",
+    "it",
+    "and",
+    "to",
+    "this",
+    "is",
+    "my",
+    "for",
+    "of",
+    "in"
+  ],
+  "outputs": {
+    "matrix": "data/processed/phase2_tfidf_matrix.npz",
+    "vocabulary": "data/processed/phase2_tfidf_vocabulary.csv",
+    "row_map": "data/processed/phase2_tfidf_rows.csv",
+    "top_terms": "reports/phase2/tfidf_top_terms.csv"
+  },
+  "limitations": [
+    "The sample was intentionally selected.",
+    "IDF was fitted on the exploratory sample.",
+    "Predictive evaluation requires train-only fit.",
+    "Top TF-IDF terms do not prove aspect sentiment.",
+    "Potential duplicate reviews were retained."
+  ]
+}
