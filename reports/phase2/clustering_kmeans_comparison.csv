@@ -1,0 +1,9 @@
+representation,k,reviews,silhouette_sample_size,silhouette_euclidean,smallest_cluster,largest_cluster,smallest_cluster_percent,largest_cluster_percent,clusters_below_1pct,inertia
+baseline,4,12226,1000,0.02229,2100,3954,17.18,32.34,0,9440.047
+baseline,6,12226,1000,0.02346,703,3053,5.75,24.97,0,9258.007
+baseline,8,12226,1000,0.02202,642,2491,5.25,20.37,0,9098.038
+baseline,10,12226,1000,0.02602,305,2516,2.49,20.58,0,8950.75
+filtered,4,12226,1000,0.01816,1927,4934,15.76,40.36,0,10009.231
+filtered,6,12226,1000,0.02162,725,4365,5.93,35.7,0,9799.51
+filtered,8,12226,1000,0.02359,677,2251,5.54,18.41,0,9639.775
+filtered,10,12226,1000,0.02872,274,2995,2.24,24.5,0,9489.229

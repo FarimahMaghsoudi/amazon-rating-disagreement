@@ -1,0 +1,57 @@
+representation,k,cluster,reviews,share_percent,unique_products,distinctive_terms,category_All_Beauty_pct,category_Appliances_pct,category_Health_and_Personal_Care_pct,rating_negative_pct,rating_neutral_pct,rating_positive_pct
+baseline,4,0,3954,32.34,808,"is, you, not, it, does, it is, if",31.11,30.02,38.87,35.66,19.22,45.12
+baseline,4,1,3318,27.14,698,"was, it was, part, had, dryer, install, filter",14.38,66.4,19.23,39.93,12.09,47.98
+baseline,4,2,2854,23.34,675,"my, product, hair, this product, this, love, my hair",51.75,7.15,41.1,20.71,7.67,71.62
+baseline,4,3,2100,17.18,486,"they, these, them, are, they are, these are, were",37.71,24.76,37.52,29.14,13.81,57.05
+baseline,6,0,2463,20.15,693,"product, this, this product, my, love, great, skin",41.29,13.15,45.55,12.34,6.46,81.2
+baseline,6,1,1854,15.16,457,"they, these, them, are, they are, these are, were",35.54,25.78,38.67,29.4,13.81,56.8
+baseline,6,2,3053,24.97,766,"you, is, if, it is, if you, does, not",27.91,33.28,38.81,34.16,19.98,45.86
+baseline,6,3,703,5.75,128,"hair, my hair, hair and, my, the hair, hair is, thick",86.2,0.0,13.8,29.16,12.8,58.04
+baseline,6,4,1711,13.99,357,"part, filter, dryer, install, to install, replacement, original",2.86,91.76,5.38,23.73,9.06,67.21
+baseline,6,5,2442,19.97,724,"was, it was, it, did, had, didn, did not",32.47,29.73,37.8,58.76,16.38,24.86
+baseline,8,0,1387,11.34,576,"not, does, does not, did not, did, waste, money",31.29,31.58,37.13,66.83,17.23,15.93
+baseline,8,1,2491,20.37,674,"product, this, my, this product, love, skin, it",43.52,10.36,46.13,16.58,9.76,73.67
+baseline,8,2,682,5.58,398,"easy, easy to, install, to install, to use, to, very easy",24.78,46.77,28.45,8.5,5.72,85.78
+baseline,8,3,1557,12.74,423,"they, these, are, them, they are, these are, were",36.29,24.41,39.31,27.1,12.85,60.05
+baseline,8,4,2041,16.69,560,"was, part, it was, dryer, had, replacement, worked",12.84,70.75,16.41,36.26,12.1,51.64
+baseline,8,5,1320,10.8,635,"you, if you, if, your, you can, you have, can",32.73,28.26,39.02,28.94,18.41,52.65
+baseline,8,6,642,5.25,124,"hair, my hair, hair and, my, the hair, thick, hair is",86.29,0.0,13.71,28.5,12.15,59.35
+baseline,8,7,2106,17.23,704,"of, of the, the, in the, in, out, there",22.6,42.83,34.57,38.6,18.09,43.3
+baseline,10,0,305,2.49,81,"ice, ice maker, maker, the ice, de, la, el",4.26,88.2,7.54,33.77,15.74,50.49
+baseline,10,1,1409,11.52,633,"you, if you, if, your, you can, you have, can",31.51,29.6,38.89,31.72,18.52,49.75
+baseline,10,2,1641,13.42,384,"filter, part, dryer, water, original, replacement, new",3.29,88.36,8.35,33.58,11.15,55.27
+baseline,10,3,1035,8.47,508,"not, does, does not, did not, did, not work, it does",28.99,32.95,38.07,67.25,15.94,16.81
+baseline,10,4,1144,9.36,512,"product, this product, the product, this, product is, great product, product and",38.99,14.95,46.07,35.14,10.31,54.55
+baseline,10,5,627,5.13,124,"hair, my hair, hair and, my, the hair, hair is, thick",85.81,0.0,14.19,28.07,12.6,59.33
+baseline,10,6,1617,13.23,431,"they, these, are, them, they are, these are, were",36.12,24.18,39.7,27.33,13.67,59.0
+baseline,10,7,607,4.96,375,"easy, easy to, install, to install, to use, to, very easy",24.05,47.45,28.5,5.93,5.93,88.14
+baseline,10,8,1325,10.84,627,"was, it was, it, didn, had, was not, but",35.77,28.6,35.62,45.13,17.43,37.43
+baseline,10,9,2516,20.58,712,"is, it, my, love, works, this is, for",38.83,16.22,44.95,19.36,13.04,67.61
+filtered,4,0,1927,15.76,729,"you, if you, if, your, you can, you have, can",33.0,30.36,36.64,30.46,17.8,51.74
+filtered,4,1,3414,27.92,700,"was, part, we, had, one, dryer, filter",12.62,67.87,19.51,38.58,13.3,48.13
+filtered,4,2,4934,40.36,809,"product, my, hair, love, skin, does, my hair",44.24,14.29,41.47,29.83,12.38,57.78
+filtered,4,3,1951,15.96,497,"they, these, are, them, they are, these are, were",37.21,25.99,36.8,28.81,13.43,57.77
+filtered,6,0,4365,35.7,802,"product, skin, my, does, love, has, works",38.53,16.01,45.45,29.3,12.67,58.03
+filtered,6,1,1776,14.53,484,"they, these, are, them, they are, these are, were",35.47,25.79,38.74,29.0,13.91,57.09
+filtered,6,2,994,8.13,207,"water, filter, ice, maker, coffee, filters, ice maker",1.31,89.03,9.66,35.01,14.69,50.3
+filtered,6,3,725,5.93,132,"hair, my hair, my, thick, your hair, curl, conditioner",84.97,0.0,15.03,29.66,12.0,58.34
+filtered,6,4,2644,21.63,683,"was, part, dryer, had, one, install, new",17.51,59.95,22.54,39.71,12.9,47.39
+filtered,6,5,1722,14.08,697,"you, if you, if, your, you can, you have, can",33.22,28.28,38.5,30.84,17.19,51.97
+filtered,8,0,1608,13.15,618,"not, does not, does, did not, did, do not, not work",30.29,29.29,40.42,65.61,16.98,17.41
+filtered,8,1,677,5.54,128,"hair, my hair, my, thick, your hair, curl, conditioner",85.97,0.0,14.03,28.21,11.82,59.97
+filtered,8,2,1465,11.98,659,"you, if you, if, your, you can, you have, can",33.31,28.6,38.09,30.72,18.09,51.19
+filtered,8,3,1824,14.92,730,"great, works, easy, very, well, works great, price",33.88,26.59,39.53,9.92,9.81,80.26
+filtered,8,4,1559,12.75,442,"they, these, are, them, they are, these are, were",35.86,25.34,38.81,27.26,13.92,58.82
+filtered,8,5,883,7.22,188,"water, filter, ice, maker, coffee, ice maker, filters",1.25,91.73,7.02,33.98,15.18,50.85
+filtered,8,6,1959,16.02,548,"was, part, dryer, one, had, we, new",13.02,68.66,18.33,38.8,12.71,48.49
+filtered,8,7,2251,18.41,627,"my, skin, me, using, been, have, ve",43.36,8.4,48.25,25.59,12.13,62.28
+filtered,10,0,1927,15.76,589,"was, part, dryer, had, one, replacement, worked",16.71,62.48,20.81,38.97,12.66,48.37
+filtered,10,1,1471,12.03,655,"you, if you, if, your, you can, you have, can",34.47,26.17,39.36,29.98,17.68,52.35
+filtered,10,2,1304,10.67,558,"not, does not, does, did not, did, not work, do not",30.98,29.14,39.88,68.56,15.11,16.33
+filtered,10,3,657,5.37,148,"filter, water, coffee, filters, cup, grounds, refrigerator",0.91,92.24,6.85,35.31,14.31,50.38
+filtered,10,4,588,4.81,355,"we, our, we have, we had, we were, we are, so we",13.78,57.31,28.91,25.17,10.03,64.8
+filtered,10,5,2995,24.5,738,"my, skin, love, product, really, use, great",41.94,12.19,45.88,18.4,11.02,70.58
+filtered,10,6,680,5.56,128,"hair, my hair, my, thick, your hair, curl, conditioner",85.59,0.0,14.41,28.38,11.91,59.71
+filtered,10,7,1451,11.87,435,"they, these, are, them, they are, these are, were",37.77,22.05,40.18,27.64,14.33,58.03
+filtered,10,8,879,7.19,524,"as, as well, well, not as, well as, advertised, described",30.6,28.33,41.07,27.65,17.18,55.18
+filtered,10,9,274,2.24,48,"ice, ice maker, maker, machine, cubes, water, makes",0.36,97.81,1.82,30.66,16.79,52.55

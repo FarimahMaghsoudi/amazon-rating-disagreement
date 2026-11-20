@@ -1,0 +1,153 @@
+{
+  "step": "phase2_08_exploratory_kmeans",
+  "sample_role": "deliberately selected exploratory reviews, not independent test data",
+  "reviews": 12226,
+  "dimension": 100,
+  "representations": [
+    "baseline",
+    "filtered"
+  ],
+  "cluster_counts": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "random_state": 42,
+  "n_init": 5,
+  "algorithm": "KMeans (Lloyd), Euclidean distance",
+  "vectors_l2_normalized": true,
+  "silhouette_sample_size": 1000,
+  "silhouette_sample_seed": 42,
+  "silhouette_metric": "euclidean",
+  "labels_used_in_fitting": false,
+  "category_and_rating_used_for_profiles_only": true,
+  "profile_term_score": "mean TF-IDF within cluster minus mean TF-IDF in entire sample",
+  "source_csv_sha256": "ef6688db2f93adc48d24aceea811fe136b7141dc86b401849cee54e2e6996474",
+  "embedding_sources": {
+    "baseline": "data/processed/phase2_lsa_baseline_k100_seed42_l2.npy",
+    "filtered": "data/processed/phase2_lsa_filtered_k100_seed42_l2.npy"
+  },
+  "comparison": [
+    {
+      "representation": "baseline",
+      "k": 4,
+      "reviews": 12226,
+      "silhouette_sample_size": 1000,
+      "silhouette_euclidean": 0.02229,
+      "smallest_cluster": 2100,
+      "largest_cluster": 3954,
+      "smallest_cluster_percent": 17.18,
+      "largest_cluster_percent": 32.34,
+      "clusters_below_1pct": 0,
+      "inertia": 9440.047
+    },
+    {
+      "representation": "baseline",
+      "k": 6,
+      "reviews": 12226,
+      "silhouette_sample_size": 1000,
+      "silhouette_euclidean": 0.02346,
+      "smallest_cluster": 703,
+      "largest_cluster": 3053,
+      "smallest_cluster_percent": 5.75,
+      "largest_cluster_percent": 24.97,
+      "clusters_below_1pct": 0,
+      "inertia": 9258.007
+    },
+    {
+      "representation": "baseline",
+      "k": 8,
+      "reviews": 12226,
+      "silhouette_sample_size": 1000,
+      "silhouette_euclidean": 0.02202,
+      "smallest_cluster": 642,
+      "largest_cluster": 2491,
+      "smallest_cluster_percent": 5.25,
+      "largest_cluster_percent": 20.37,
+      "clusters_below_1pct": 0,
+      "inertia": 9098.038
+    },
+    {
+      "representation": "baseline",
+      "k": 10,
+      "reviews": 12226,
+      "silhouette_sample_size": 1000,
+      "silhouette_euclidean": 0.02602,
+      "smallest_cluster": 305,
+      "largest_cluster": 2516,
+      "smallest_cluster_percent": 2.49,
+      "largest_cluster_percent": 20.58,
+      "clusters_below_1pct": 0,
+      "inertia": 8950.75
+    },
+    {
+      "representation": "filtered",
+      "k": 4,
+      "reviews": 12226,
+      "silhouette_sample_size": 1000,
+      "silhouette_euclidean": 0.01816,
+      "smallest_cluster": 1927,
+      "largest_cluster": 4934,
+      "smallest_cluster_percent": 15.76,
+      "largest_cluster_percent": 40.36,
+      "clusters_below_1pct": 0,
+      "inertia": 10009.231
+    },
+    {
+      "representation": "filtered",
+      "k": 6,
+      "reviews": 12226,
+      "silhouette_sample_size": 1000,
+      "silhouette_euclidean": 0.02162,
+      "smallest_cluster": 725,
+      "largest_cluster": 4365,
+      "smallest_cluster_percent": 5.93,
+      "largest_cluster_percent": 35.7,
+      "clusters_below_1pct": 0,
+      "inertia": 9799.51
+    },
+    {
+      "representation": "filtered",
+      "k": 8,
+      "reviews": 12226,
+      "silhouette_sample_size": 1000,
+      "silhouette_euclidean": 0.02359,
+      "smallest_cluster": 677,
+      "largest_cluster": 2251,
+      "smallest_cluster_percent": 5.54,
+      "largest_cluster_percent": 18.41,
+      "clusters_below_1pct": 0,
+      "inertia": 9639.775
+    },
+    {
+      "representation": "filtered",
+      "k": 10,
+      "reviews": 12226,
+      "silhouette_sample_size": 1000,
+      "silhouette_euclidean": 0.02872,
+      "smallest_cluster": 274,
+      "largest_cluster": 2995,
+      "smallest_cluster_percent": 2.24,
+      "largest_cluster_percent": 24.5,
+      "clusters_below_1pct": 0,
+      "inertia": 9489.229
+    }
+  ],
+  "outputs": {
+    "comparison": "reports/phase2/clustering_kmeans_comparison.csv",
+    "profiles": "reports/phase2/clustering_kmeans_profiles.csv",
+    "assignments": "data/processed/phase2_cluster_assignments.csv",
+    "silhouette_figure": "figures/phase2/clustering_kmeans_silhouette.png"
+  },
+  "limitations": [
+    "This is an exploratory comparison, not final model selection.",
+    "Silhouette is estimated on one fixed subset, not all reviews.",
+    "Different representations define different geometries.",
+    "K-Means assumes compact clusters under Euclidean distance.",
+    "Cluster terms do not establish sentiment or causality.",
+    "Sample selection and duplicate candidates can influence results.",
+    "Seed and subsample stability must be assessed later.",
+    "Category and rating associations are descriptive."
+  ]
+}
