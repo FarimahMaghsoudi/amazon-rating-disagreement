@@ -1,0 +1,68 @@
+{
+  "step": "phase2_06_truncated_svd_lsa",
+  "source": "data/processed/phase2_tfidf_matrix.npz",
+  "sample_role": "exploratory; no held-out test set used",
+  "input_shape": [
+    12226,
+    6000
+  ],
+  "output_shape": [
+    12226,
+    50
+  ],
+  "n_components": 50,
+  "random_state": 42,
+  "algorithm": "randomized",
+  "n_iter": 7,
+  "explained_variance_ratio_sum": 0.102805,
+  "explained_variance_ratio_first_3": [
+    0.002469,
+    0.004744,
+    0.003956
+  ],
+  "cumulative_explained_variance_first_3": 0.011169,
+  "zero_projected_vectors": 0,
+  "component_1_highest_loading_terms": [
+    "the",
+    "it",
+    "and",
+    "to",
+    "this",
+    "is",
+    "my",
+    "for",
+    "of",
+    "in"
+  ],
+  "component_1_general_words_in_top_10": [
+    "and",
+    "for",
+    "in",
+    "is",
+    "it",
+    "my",
+    "of",
+    "the",
+    "this",
+    "to"
+  ],
+  "labels_used_for_fit": false,
+  "labels_used_for_plots_only": true,
+  "normalized_for_cosine_comparison": true,
+  "outputs": {
+    "raw_embedding": "data/processed/phase2_lsa_k50_seed42.npy",
+    "l2_embedding": "data/processed/phase2_lsa_k50_seed42_l2.npy",
+    "component_terms": "reports/phase2/lsa_k50_seed42_component_terms.csv",
+    "category_figure": "figures/phase2/lsa_k50_seed42_by_category.png",
+    "rating_figure": "figures/phase2/lsa_k50_seed42_by_rating_group.png",
+    "variance_figure": "figures/phase2/lsa_k50_seed42_variance.png"
+  },
+  "limitations": [
+    "Intentionally selected exploratory sample.",
+    "Two-dimensional plots can distort distances.",
+    "Loading signs do not indicate sentiment.",
+    "Variance ratio is not semantic retention.",
+    "Component count has not been optimized.",
+    "General-language terms were not removed."
+  ]
+}

@@ -1,0 +1,101 @@
+component,side,rank,term,loading
+1,highest_loading,1,the,0.250953
+1,highest_loading,2,it,0.2257822
+1,highest_loading,3,and,0.203147
+1,highest_loading,4,to,0.2016181
+1,highest_loading,5,this,0.1608292
+1,highest_loading,6,is,0.1535428
+1,highest_loading,7,my,0.1478091
+1,highest_loading,8,for,0.1467389
+1,highest_loading,9,of,0.1428097
+1,highest_loading,10,in,0.1324166
+1,lowest_loading,1,en,0.0002027
+1,lowest_loading,2,se,0.0002899
+1,lowest_loading,3,que,0.0003413
+1,lowest_loading,4,el,0.0003542
+1,lowest_loading,5,es,0.0004284
+1,lowest_loading,6,lo,0.000561
+1,lowest_loading,7,la,0.0006223
+1,lowest_loading,8,vg,0.0007204
+1,lowest_loading,9,mg,0.0009213
+1,lowest_loading,10,cuff,0.0009251
+2,highest_loading,1,they,0.4179022
+2,highest_loading,2,these,0.358338
+2,highest_loading,3,are,0.3183356
+2,highest_loading,4,them,0.2615333
+2,highest_loading,5,they are,0.2115855
+2,highest_loading,6,these are,0.136017
+2,highest_loading,7,were,0.1013054
+2,highest_loading,8,and they,0.0923539
+2,highest_loading,9,you,0.0747675
+2,highest_loading,10,but they,0.072924
+2,lowest_loading,1,it,-0.2714786
+2,lowest_loading,2,this,-0.1834403
+2,lowest_loading,3,was,-0.1371326
+2,lowest_loading,4,product,-0.1292613
+2,lowest_loading,5,is,-0.1036999
+2,lowest_loading,6,this product,-0.1031218
+2,lowest_loading,7,it was,-0.0941686
+2,lowest_loading,8,it is,-0.0851101
+2,lowest_loading,9,and it,-0.0829115
+2,lowest_loading,10,works,-0.059829
+3,highest_loading,1,hair,0.2817149
+3,highest_loading,2,love,0.1542006
+3,highest_loading,3,my hair,0.1407256
+3,highest_loading,4,product,0.136375
+3,highest_loading,5,is,0.1263145
+3,highest_loading,6,this product,0.1238799
+3,highest_loading,7,my,0.1163872
+3,highest_loading,8,you,0.109515
+3,highest_loading,9,use,0.1062265
+3,highest_loading,10,this,0.1002807
+3,lowest_loading,1,was,-0.2207339
+3,lowest_loading,2,the,-0.1565443
+3,lowest_loading,3,filter,-0.1206977
+3,lowest_loading,4,part,-0.1181888
+3,lowest_loading,5,we,-0.1179505
+3,lowest_loading,6,fit,-0.113079
+3,lowest_loading,7,had,-0.1092672
+3,lowest_loading,8,one,-0.104675
+3,lowest_loading,9,water,-0.0982185
+3,lowest_loading,10,it was,-0.0927353
+4,highest_loading,1,not,0.2633142
+4,highest_loading,2,you,0.2414916
+4,highest_loading,3,if,0.1555312
+4,highest_loading,4,does,0.1334596
+4,highest_loading,5,your,0.1295697
+4,highest_loading,6,if you,0.1229691
+4,highest_loading,7,do,0.1097464
+4,highest_loading,8,does not,0.1067188
+4,highest_loading,9,is,0.0983569
+4,highest_loading,10,but,0.0878914
+4,lowest_loading,1,my,-0.2367256
+4,lowest_loading,2,easy,-0.1846746
+4,lowest_loading,3,easy to,-0.1717095
+4,lowest_loading,4,and,-0.1578699
+4,lowest_loading,5,great,-0.136497
+4,lowest_loading,6,for,-0.12955
+4,lowest_loading,7,for my,-0.1254646
+4,lowest_loading,8,love,-0.1187734
+4,lowest_loading,9,was,-0.1164627
+4,lowest_loading,10,hair,-0.0974031
+5,highest_loading,1,easy,0.2894414
+5,highest_loading,2,easy to,0.2664486
+5,highest_loading,3,you,0.2403138
+5,highest_loading,4,is,0.1822585
+5,highest_loading,5,to,0.1695682
+5,highest_loading,6,use,0.1514505
+5,highest_loading,7,to use,0.1484576
+5,highest_loading,8,install,0.1079718
+5,highest_loading,9,if you,0.1033132
+5,highest_loading,10,to install,0.0984125
+5,lowest_loading,1,not,-0.1724857
+5,lowest_loading,2,was,-0.1719603
+5,lowest_loading,3,my,-0.1649103
+5,lowest_loading,4,hair,-0.1518615
+5,lowest_loading,5,did,-0.1502164
+5,lowest_loading,6,did not,-0.123032
+5,lowest_loading,7,work,-0.1047634
+5,lowest_loading,8,product,-0.0937375
+5,lowest_loading,9,my hair,-0.0935434
+5,lowest_loading,10,didn,-0.0893827
