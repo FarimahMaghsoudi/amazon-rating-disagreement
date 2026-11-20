@@ -1,0 +1,10 @@
+aspect,same_nonzero_direction_all_three_categories,min_category_mean_gap_pp,max_category_mean_gap_pp,range_category_means_pp
+performance,True,-8.707,-1.837,6.87
+quality_material,True,0.407,6.012,5.605
+durability,True,4.426,8.926,4.5
+ease_of_use,True,-9.103,-3.794,5.309
+price_value,False,-1.567,5.025,6.592
+packaging_delivery,True,1.1,4.49,3.39
+fit_compatibility,False,-4.841,0.128,4.969
+comfort_sensory,False,-4.702,0.579,5.281
+service_returns,True,12.92,15.996,3.076

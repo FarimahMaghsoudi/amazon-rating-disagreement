@@ -1,0 +1,78 @@
+{
+  "step": "phase2_11_cross_category_structured",
+  "source_sha256": "ef6688db2f93adc48d24aceea811fe136b7141dc86b401849cee54e2e6996474",
+  "n_reviews": 12226,
+  "eligible_products": 711,
+  "n_aspects": 9,
+  "category_counts": {
+    "All_Beauty": 228,
+    "Health_and_Personal_Care": 238,
+    "Appliances": 245
+  },
+  "price_medians_by_category_observed_eligible": {
+    "All_Beauty": 14.469999999999999,
+    "Health_and_Personal_Care": 14.62,
+    "Appliances": 22.54
+  },
+  "price_band_product_counts": {
+    "All_Beauty": {
+      "price_missing": 154,
+      "lower_price_half": 37,
+      "upper_price_half": 37
+    },
+    "Appliances": {
+      "lower_price_half": 85,
+      "upper_price_half": 84,
+      "price_missing": 76
+    },
+    "Health_and_Personal_Care": {
+      "price_missing": 169,
+      "lower_price_half": 35,
+      "upper_price_half": 34
+    }
+  },
+  "feature_band_product_counts": {
+    "features_listed": 395,
+    "no_features_listed": 316
+  },
+  "review_length_median_words": 40.0,
+  "bootstrap_iterations": 1000,
+  "bootstrap_seed": 42,
+  "product_key": [
+    "category",
+    "parent_asin"
+  ],
+  "gap_definition": "Negative minus positive within-product aspect mention percentages",
+  "primary_weighting": "One vote per eligible product within each analysis subgroup",
+  "cross_category_evidence": "Descriptive heterogeneity only; not leave-one-category-out generalization",
+  "joint_text_structured": [
+    "Aspect mention gaps by category-specific price bands",
+    "Aspect mention gaps by product feature-list presence",
+    "Aspect mention gaps by verified-purchase status",
+    "Aspect mention gaps by review length"
+  ],
+  "notes": [
+    "Structured subgroup comparisons are not causal effects.",
+    "Missing product prices form a separate group.",
+    "Price halves use category-specific observed medians.",
+    "Review strata require both rating groups within each stratum.",
+    "Subgroup product populations may differ.",
+    "Bootstrap is performed at product level.",
+    "Percentile intervals are not multiplicity-adjusted.",
+    "Products were purposefully sampled.",
+    "Aspect dictionary is not independently validated.",
+    "Helpful votes are excluded as potentially post-review information.",
+    "No predictive generalization or causal effect is claimed."
+  ],
+  "outputs": {
+    "category_gaps": "reports/phase2/aspect_category_gaps.csv",
+    "category_contrasts": "reports/phase2/aspect_category_contrasts.csv",
+    "category_direction": "reports/phase2/aspect_category_direction.csv",
+    "metadata_strata": "reports/phase2/aspect_metadata_strata.csv",
+    "review_strata": "reports/phase2/aspect_review_strata.csv",
+    "sampling_strata": "reports/phase2/aspect_selection_strata.csv",
+    "category_figure": "figures/phase2/aspect_cross_category_heatmap.png",
+    "price_figure": "figures/phase2/aspect_price_band_heatmap.png",
+    "audit": "reports/phase2/aspect_cross_category_structured_audit.json"
+  }
+}
