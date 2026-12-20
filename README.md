@@ -877,3 +877,33 @@ python src/phase3_12_final_evaluation.py
 Macro-F1 نهایی مدل منتخب برابر 0.5324 است.
 انتخاب مدل بر اساس Validation انجام شد و
 پس از مشاهده نتایج Test تغییر نکرد.
+
+### 11.9 Category and Modality Analysis
+
+برای بررسی عملکرد مدل‌ها در دسته‌های مختلف،
+ارزیابی دسته‌محور و مقایسه کنترل‌شده ارزش
+افزوده منابع اطلاعاتی انجام شدند.
+
+همچنین تعمیم‌پذیری مدل‌ها به دسته‌های دیده‌نشده
+با روش Leave-One-Category-Out بررسی شد.
+
+اجرای مراحل:
+
+```bash
+python src/phase3_13_category_modality_analysis.py
+python src/phase3_14_cross_category_evaluation.py
+```
+
+خروجی‌های اصلی:
+
+- `reports/phase3/category_benchmark.csv`
+- `reports/phase3/modality_contribution.csv`
+- `reports/phase3/cross_category_benchmark.csv`
+- `reports/phase3/cross_category_comparison.csv`
+- `figures/phase3/category_modality_comparison.png`
+
+در مقایسه کنترل‌شده، اطلاعات متنی در هر سه
+دسته محصول موجب افزایش Macro-F1 شدند.
+
+نتایج LOCO نیز قابلیت انتقال اطلاعات متنی
+میان دسته‌ها را نشان دادند.

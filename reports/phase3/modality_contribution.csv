@@ -1,0 +1,9 @@
+category,comparison,base_model,augmented_model,delta_macro_f1,delta_accuracy,mae_reduction
+All_Beauty,add_text,structured_matched,fusion_matched,0.3591877035839913,0.44612286002014095,1.397113125209802
+All_Beauty,add_structured,text_only,fusion_matched,0.005244158945135635,0.002349781805975115,-0.0006713662302786361
+Appliances,add_text,structured_matched,fusion_matched,0.2904963160245877,0.2605633802816901,0.8779342723004695
+Appliances,add_structured,text_only,fusion_matched,-0.0005279236120850905,0.008048289738430525,0.002012072434607659
+Health_and_Personal_Care,add_text,structured_matched,fusion_matched,0.34768746276722295,0.41482226693494295,1.2967806841046277
+Health_and_Personal_Care,add_structured,text_only,fusion_matched,-0.007640633581221801,-0.010395707578806146,-0.028504359490274966
+Overall,add_text,structured_matched,fusion_matched,0.3241356227890755,0.37381191993738117,1.1905400872190541
+Overall,add_structured,text_only,fusion_matched,-0.000579506581575906,0.0,-0.00905736330090573
