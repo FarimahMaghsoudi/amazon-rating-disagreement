@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "split_unit": "parent_asin",
+  "stratification": "category",
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "total_products": 3000,
+  "total_reviews": 59592,
+  "product_overlap": false,
+  "splits": {
+    "train": {
+      "products": 2100,
+      "reviews": 41708,
+      "rating_counts": {
+        "1": 5692,
+        "2": 2272,
+        "3": 2936,
+        "4": 4704,
+        "5": 26104
+      }
+    },
+    "validation": {
+      "products": 450,
+      "reviews": 8941,
+      "rating_counts": {
+        "1": 1197,
+        "2": 457,
+        "3": 582,
+        "4": 1056,
+        "5": 5649
+      }
+    },
+    "test": {
+      "products": 450,
+      "reviews": 8943,
+      "rating_counts": {
+        "1": 1209,
+        "2": 449,
+        "3": 650,
+        "4": 1021,
+        "5": 5614
+      }
+    }
+  }
+}

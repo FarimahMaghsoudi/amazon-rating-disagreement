@@ -724,3 +724,25 @@ python src/phase3_03_class_distribution.py
 - `figures/phase3/class_distribution.png`
 
 نمونه نهایی دارای عدم توازن کلاس‌ها با نسبت ۱۱٫۷۵۸ است. بنابراین ارزیابی مدل‌ها علاوه بر Accuracy، بر Macro-F1 و معیارهای عملکرد هر کلاس متکی خواهد بود.
+
+### ۱۱.۳. تقسیم داده و ممیزی نشت اطلاعات
+
+داده‌ها با Seed برابر با ۴۲ و در سطح محصول، به نسبت ۷۰/۱۵/۱۵ تقسیم شدند. کنترل هم‌پوشانی شناسه محصولات، نسخه محصولات، نقدها و کاربران انجام شد.
+
+پس از کنارگذاری دو نقد دارای متن بلند مشترک میان محصولات متفاوت، مجموعه نهایی مدل‌سازی شامل ۵۹٬۵۹۰ نقد از ۳٬۰۰۰ محصول است.
+
+#### اجرای تحلیل‌ها
+
+```powershell
+python src/phase3_04_product_split.py
+python src/phase3_05_leakage_audit.py
+```
+
+#### خروجی‌ها
+
+- `reports/phase3/product_split.csv`
+- `reports/phase3/split_audit.json`
+- `reports/phase3/leakage_audit.json`
+- `data/processed/phase3_model_reviews.csv`
+
+تقسیم محصولات ثابت بوده و مجموعه Test فقط برای ارزیابی نهایی آزمایش اصلی استفاده خواهد شد.

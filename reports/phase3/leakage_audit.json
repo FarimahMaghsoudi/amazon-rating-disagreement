@@ -1,0 +1,50 @@
+{
+  "input_reviews": 59592,
+  "quarantined_reviews": 2,
+  "cross_product_identical_long_texts": 1,
+  "min_shared_text_words": 20,
+  "ambiguous_product_variants": 0,
+  "output_reviews": 59590,
+  "output_products": 3000,
+  "pairwise_overlap": {
+    "train_vs_validation": {
+      "review_id": 0,
+      "parent_asin": 0,
+      "asin": 0,
+      "user_id": 120
+    },
+    "train_vs_test": {
+      "review_id": 0,
+      "parent_asin": 0,
+      "asin": 0,
+      "user_id": 89
+    },
+    "validation_vs_test": {
+      "review_id": 0,
+      "parent_asin": 0,
+      "asin": 0,
+      "user_id": 32
+    }
+  },
+  "splits": {
+    "train": {
+      "reviews": 41707,
+      "products": 2100,
+      "unique_users": 41413,
+      "quarantined_reviews": 1
+    },
+    "validation": {
+      "reviews": 8940,
+      "products": 450,
+      "unique_users": 8922,
+      "quarantined_reviews": 1
+    },
+    "test": {
+      "reviews": 8943,
+      "products": 450,
+      "unique_users": 8929,
+      "quarantined_reviews": 0
+    }
+  },
+  "status": "passed"
+}
