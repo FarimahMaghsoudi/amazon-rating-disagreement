@@ -770,3 +770,27 @@ python src/phase3_07_validate_preprocessing.py
 
 پیش‌پردازش آماری فقط با داده آموزشی انجام شد
 و اعتبارسنجی پیش‌پردازش با موفقیت به پایان رسید.
+
+### 11.5 Initial Predictive Benchmarks
+
+چهار مدل اولیه برای پیش‌بینی امتیاز نقدها
+آموزش داده شدند:
+
+- Dummy Classifier
+- Structured-only Logistic Regression
+- Text-only Logistic Regression
+- Fusion Logistic Regression
+
+اجرای اسکریپت:
+
+```bash
+python src/phase3_08_benchmark.py
+```
+
+گزارش نتایج:
+
+- `reports/phase3/baseline_metrics.json`
+- `reports/phase3/logistic_benchmarks.json`
+
+معیار اصلی مقایسه مدل‌ها Macro-F1 است.
+نتایج اولیه صرفاً مربوط به مجموعه اعتبارسنجی هستند.
