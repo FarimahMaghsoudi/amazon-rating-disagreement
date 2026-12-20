@@ -817,3 +817,29 @@ python src/phase3_09_nonlinear_benchmark.py
 
 جدول مقایسه اولیه شامل شش مدل از سه خانواده
 مدل‌سازی است و بر اساس Macro-F1 مرتب شده است.
+
+### 11.7 Hyperparameter Tuning
+
+برای تنظیم ابرپارامترها از اعتبارسنجی متقاطع
+سه‌بخشی محصول‌محور استفاده شد.
+
+- Cross-validation: StratifiedGroupKFold
+- Group: parent_asin
+- Scoring: Macro-F1
+- Number of configurations: 28
+- Total model fits: 84
+
+اجرای اسکریپت:
+
+```bash
+python src/phase3_10_hyperparameter_tuning.py
+```
+
+گزارش‌های خروجی:
+
+- `reports/phase3/cv_fold_audit.json`
+- `reports/phase3/cv_tuning_results.csv`
+- `reports/phase3/best_cv_parameters.csv`
+
+تمام مراحل جست‌وجوی ابرپارامترها صرفاً روی
+مجموعه آموزشی انجام شدند.

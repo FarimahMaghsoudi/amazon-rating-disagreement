@@ -1,0 +1,47 @@
+[
+  {
+    "fold": 1,
+    "train_reviews": 27820,
+    "validation_reviews": 13887,
+    "train_products": 1401,
+    "validation_products": 699,
+    "product_overlap": 0,
+    "validation_rating_counts": {
+      "1": 1891,
+      "2": 757,
+      "3": 978,
+      "4": 1569,
+      "5": 8692
+    }
+  },
+  {
+    "fold": 2,
+    "train_reviews": 27811,
+    "validation_reviews": 13896,
+    "train_products": 1400,
+    "validation_products": 700,
+    "product_overlap": 0,
+    "validation_rating_counts": {
+      "1": 1900,
+      "2": 757,
+      "3": 979,
+      "4": 1568,
+      "5": 8692
+    }
+  },
+  {
+    "fold": 3,
+    "train_reviews": 27783,
+    "validation_reviews": 13924,
+    "train_products": 1399,
+    "validation_products": 701,
+    "product_overlap": 0,
+    "validation_rating_counts": {
+      "1": 1901,
+      "2": 758,
+      "3": 979,
+      "4": 1567,
+      "5": 8719
+    }
+  }
+]
