@@ -650,3 +650,33 @@ Text-only Logistic Regression
 - Text-only LR: 0.5324
 
 مجموعه آزمون در تنظیم ابرپارامترها استفاده نشد.
+
+### Final Model Selection and Test Evaluation
+
+مدل منتخب:
+Text-only Logistic Regression
+
+تنظیمات منتخب:
+
+- C: 0.1
+- class_weight: balanced
+
+آموزش نهایی:
+
+- تعداد نقدها: 50,647
+- تعداد محصولات: 2,550
+
+ارزیابی نهایی:
+
+- تعداد نقدهای Test: 8,943
+- تعداد محصولات Test: 450
+- Accuracy: 0.6936
+- Macro-F1: 0.5324
+- Balanced Accuracy: 0.5649
+- Weighted-F1: 0.7185
+- MAE: 0.4519
+
+ارزیابی کنترل‌شده منابع اطلاعاتی با تنظیمات
+یکسان نیز انجام شد.
+
+هیچ تنظیمی بر اساس نتایج مجموعه آزمون تغییر نکرد.

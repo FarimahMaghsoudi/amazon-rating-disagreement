@@ -843,3 +843,37 @@ python src/phase3_10_hyperparameter_tuning.py
 
 تمام مراحل جست‌وجوی ابرپارامترها صرفاً روی
 مجموعه آموزشی انجام شدند.
+
+### 11.8 Final Model Selection and Evaluation
+
+مدل‌ها با بهترین ابرپارامترهای انتخاب‌شده
+روی مجموعه اعتبارسنجی مستقل ارزیابی شدند.
+
+مدل منتخب:
+Text-only Logistic Regression
+
+- C: 0.1
+- class_weight: balanced
+
+برای ارزیابی نهایی، مجموعه‌های Train و
+Validation ترکیب شده و مدل‌ها روی Test
+مستقل ارزیابی شدند.
+
+اجرای مراحل:
+
+```bash
+python src/phase3_11_tuned_validation.py
+python src/phase3_12_final_evaluation.py
+```
+
+خروجی‌های اصلی:
+
+- `reports/phase3/tuned_validation_metrics.json`
+- `reports/phase3/tuned_validation_benchmark.csv`
+- `reports/phase3/final_test_metrics.json`
+- `reports/phase3/final_test_benchmark.csv`
+- `data/processed/phase3_test_predictions.csv`
+
+Macro-F1 نهایی مدل منتخب برابر 0.5324 است.
+انتخاب مدل بر اساس Validation انجام شد و
+پس از مشاهده نتایج Test تغییر نکرد.
