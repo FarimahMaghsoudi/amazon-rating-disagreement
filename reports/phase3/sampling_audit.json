@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "products_per_category": 1000,
+  "reviews_per_product": 20,
+  "excluded_exploratory_products": 900,
+  "by_category": {
+    "All_Beauty": {
+      "eligible_products": 5737,
+      "selected_products": 1000,
+      "sampled_reviews": 20000
+    },
+    "Health_and_Personal_Care": {
+      "eligible_products": 3897,
+      "selected_products": 1000,
+      "sampled_reviews": 20000
+    },
+    "Appliances": {
+      "eligible_products": 14325,
+      "selected_products": 1000,
+      "sampled_reviews": 20000
+    }
+  },
+  "total_products": 3000,
+  "total_reviews": 60000
+}
