@@ -1,0 +1,15 @@
+{
+  "total_reviews": 59592,
+  "total_products": 3000,
+  "majority_rating": 5,
+  "majority_class_pct": 62.7047,
+  "minority_rating": 2,
+  "imbalance_ratio": 11.758,
+  "reviews_per_product": {
+    "min": 13,
+    "median": 20.0,
+    "max": 20
+  },
+  "products_with_positive_and_negative_reviews": 2656,
+  "mixed_product_pct": 88.5333
+}

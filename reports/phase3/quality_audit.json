@@ -1,0 +1,31 @@
+{
+  "input_rows": 60000,
+  "missing_values": {
+    "review_id": 0,
+    "category": 0,
+    "parent_asin": 0,
+    "asin": 0,
+    "user_id": 0,
+    "rating": 0,
+    "title": 0,
+    "text_prepared": 0,
+    "timestamp": 0,
+    "verified_purchase": 0
+  },
+  "invalid_ratings": 0,
+  "duplicate_review_ids": 0,
+  "invalid_timestamps": 0,
+  "unknown_verified_purchase": 0,
+  "incomplete_identity_rows": 0,
+  "duplicate_candidate_rows": 762,
+  "removed_redundant_rows": 408,
+  "cross_product_identical_long_texts": 1,
+  "cross_product_identical_long_text_rows": 2,
+  "output_rows": 59592,
+  "output_products": 3000,
+  "reviews_by_category": {
+    "All_Beauty": 19868,
+    "Appliances": 19864,
+    "Health_and_Personal_Care": 19860
+  }
+}

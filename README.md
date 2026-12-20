@@ -703,3 +703,24 @@ python src/phase3_01_sample_reviews.py
 - `reports/phase3_draft.md`: مستندات علمی فاز سوم
 
 فایل‌های خام و داده‌های پردازش‌شده حجیم در مخزن Git ثبت نمی‌شوند.
+
+### ۱۱.۲. ممیزی کیفیت و تحلیل ترکیب نمونه
+
+پس از نمونه‌گیری مستقل، اعتبار رکوردها، مقادیر گمشده، شناسه‌ها و نقدهای تکراری بررسی شدند. با حذف ۴۰۸ رکورد اضافی، نمونه نهایی شامل ۵۹٬۵۹۲ نقد از ۳٬۰۰۰ محصول است.
+
+#### اجرای تحلیل‌ها
+
+```powershell
+python src/phase3_02_quality_audit.py
+python src/phase3_03_class_distribution.py
+```
+
+#### خروجی‌ها
+
+- `data/processed/phase3_reviews_clean.csv`
+- `reports/phase3/quality_audit.json`
+- `reports/phase3/class_distribution.csv`
+- `reports/phase3/sample_composition.json`
+- `figures/phase3/class_distribution.png`
+
+نمونه نهایی دارای عدم توازن کلاس‌ها با نسبت ۱۱٫۷۵۸ است. بنابراین ارزیابی مدل‌ها علاوه بر Accuracy، بر Macro-F1 و معیارهای عملکرد هر کلاس متکی خواهد بود.
