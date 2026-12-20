@@ -794,3 +794,26 @@ python src/phase3_08_benchmark.py
 
 معیار اصلی مقایسه مدل‌ها Macro-F1 است.
 نتایج اولیه صرفاً مربوط به مجموعه اعتبارسنجی هستند.
+
+### 11.6 Nonlinear Model and Initial Comparison
+
+برای مقایسه مدل‌های خطی و غیرخطی، دو مدل
+Logistic Regression و Random Forest با
+نمایش یکسان LSA Fusion آموزش داده شدند.
+
+نمایش LSA Fusion شامل 100 ویژگی متنی و
+11 ویژگی ساختاریافته است.
+
+اجرای اسکریپت:
+
+```bash
+python src/phase3_09_nonlinear_benchmark.py
+```
+
+خروجی‌های اصلی:
+
+- `reports/phase3/nonlinear_benchmarks.json`
+- `reports/phase3/initial_benchmark.csv`
+
+جدول مقایسه اولیه شامل شش مدل از سه خانواده
+مدل‌سازی است و بر اساس Macro-F1 مرتب شده است.

@@ -609,3 +609,27 @@ $$
 - استانداردسازی ویژگی‌های عددی: StandardScaler
 - یادگیری پارامترهای پیش‌پردازش: فقط Train
 - وضعیت اعتبارسنجی پیش‌پردازش: Passed
+
+### Initial Predictive Models
+
+خانواده‌های مدل‌سازی:
+
+- Dummy Classifier
+- Logistic Regression
+- Random Forest
+
+نمایش‌های اطلاعاتی بررسی‌شده:
+
+- Structured-only
+- TF-IDF Text-only
+- TF-IDF Fusion
+- LSA Fusion
+
+معیار اصلی مقایسه مدل‌ها: Macro-F1
+
+مدل دارای بهترین Macro-F1 اولیه:
+Text-only Logistic Regression
+
+نتایج فعلی مربوط به مجموعه اعتبارسنجی هستند
+و انتخاب نهایی مدل پس از تنظیم ابرپارامترها
+انجام خواهد شد.
