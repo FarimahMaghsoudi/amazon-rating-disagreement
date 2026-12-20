@@ -907,3 +907,32 @@ python src/phase3_14_cross_category_evaluation.py
 
 نتایج LOCO نیز قابلیت انتقال اطلاعات متنی
 میان دسته‌ها را نشان دادند.
+
+### 11.10 Bootstrap Uncertainty Analysis
+
+برای بررسی عدم قطعیت معیارهای ارزیابی،
+از Strapified Paired Product-level Bootstrap
+با 2000 تکرار و فاصله اطمینان 95 درصدی
+استفاده شد.
+
+اجرای اسکریپت:
+
+```bash
+python src/phase3_15_bootstrap_uncertainty.py
+```
+
+خروجی‌های اصلی:
+
+- `reports/phase3/bootstrap_model_intervals.csv`
+- `reports/phase3/bootstrap_paired_differences.csv`
+- `figures/phase3/bootstrap_confidence_intervals.png`
+
+فاصله اطمینان Macro-F1 مدل منتخب:
+
+0.5324 [0.5174, 0.5464]
+
+مقایسه‌های زوجی از ارزش افزوده اطلاعات متنی
+در هر سه دسته محصول حمایت کردند.
+
+شواهد کافی برای برتری قطعی Fusion نسبت به
+Text-only در کل مجموعه آزمون مشاهده نشد.
