@@ -303,3 +303,96 @@
 همچنین آستانه‌های مبتنی بر داده، مانند میانه طول نقد یا قیمت، در صورت استفاده در مدل، باید فقط با داده آموزشی برآورد شوند تا از نشت اطلاعات جلوگیری شود.
 
 خروجی‌های این مرحله در پوشه `reports/phase2/` مستند شده‌اند.
+
+## Phase 3 — Predictive Feature Selection
+
+در فاز سوم، متغیر هدف امتیاز ثبت‌شده هر نقد
+در مقیاس ۱ تا ۵ است.
+
+ویژگی‌های ورودی بر اساس دسترس‌پذیری اطلاعات،
+ارتباط با مسئله و جلوگیری از نشت اطلاعات انتخاب شدند.
+
+### Structured features
+
+- review_year
+- review_month
+- product_price
+- product_features_count
+- product_description_word_count
+- product_title_word_count
+- verified_purchase_flag
+- price_missing
+- product_features_missing
+- product_description_missing
+- metadata_found
+
+### Text features
+
+- title
+- text_prepared
+
+### Feature exclusions
+
+شناسه‌های نقد، کاربر و محصول، برچسب تقسیم‌بندی،
+تعداد رأی مفیدبودن و آمار تجمیعی امتیازات محصول
+به عنوان ورودی مدل استفاده نمی‌شوند.
+
+دسته‌بندی محصول برای تقسیم‌بندی داده‌ها،
+تحلیل زیرگروه‌ها و ارزیابی تعمیم‌پذیری میان
+دسته‌ها حفظ می‌شود، اما ورودی مدل اصلی نیست.
+
+طول متن و عنوان نقد از مدل ساختاریافته حذف شده‌اند
+تا اطلاعات ساختاریافته و متن نقد به صورت مجزا
+ارزیابی شوند.
+
+فهرست ویژگی‌های مجاز در فایل
+`src/phase3_features.py` تعریف شده است.
+
+### Structured Feature Quality and Preprocessing
+
+تمام 3,000 محصول نمونه با متادیتای اصلی اتصال موفق داشتند.
+
+ویژگی product_price تنها ویژگی دارای مقدار گمشده
+در مجموعه آموزشی بود.
+
+ویژگی price_missing برای حفظ اطلاعات مربوط به
+فقدان قیمت استفاده می‌شود.
+
+ویژگی metadata_found در نمونه فعلی ثابت است
+و برای حفظ سازگاری فرایند استخراج نگهداری می‌شود.
+
+سیاست پیش‌پردازش:
+
+- ویژگی‌های عددی: Median Imputation و StandardScaler
+- ویژگی‌های دودویی: Most Frequent Imputation
+- یادگیری پارامترها: صرفاً از داده‌های آموزشی
+
+اسکریپت استخراج ویژگی‌ها:
+`src/phase3_06_structured_features.py`
+
+تابع تعریف پیش‌پردازش:
+`build_structured_preprocessor` در `src/phase3_features.py`
+
+### Text Representation
+
+عنوان و متن آماده‌شده نقد در ویژگی review_text
+با یکدیگر ترکیب می‌شوند.
+
+نمایش عددی متن با TF-IDF و حداکثر 6,000
+ویژگی تک‌کلمه‌ای و دوکلمه‌ای انجام می‌شود.
+
+پارامترهای TF-IDF فقط از داده آموزشی یاد گرفته
+می‌شوند.
+
+ابعاد اولیه منابع اطلاعاتی عبارت‌اند از:
+
+- Structured-only: 11 features
+- Text-only: 6000 features
+- Fusion: 6011 features
+
+توابع مشترک استخراج و پیش‌پردازش در فایل
+`src/phase3_features.py` تعریف شده‌اند.
+
+اعتبارسنجی پیش‌پردازش توسط اسکریپت
+`src/phase3_07_validate_preprocessing.py`
+انجام می‌شود.

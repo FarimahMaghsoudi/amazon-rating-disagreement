@@ -1,0 +1,35 @@
+{
+  "fit_split": "train",
+  "transformed_splits": [
+    "train",
+    "validation"
+  ],
+  "test_transformed": false,
+  "structured": {
+    "train_shape": [
+      41707,
+      11
+    ],
+    "validation_shape": [
+      8940,
+      11
+    ],
+    "feature_count": 11
+  },
+  "text": {
+    "train_shape": [
+      41707,
+      6000
+    ],
+    "validation_shape": [
+      8940,
+      6000
+    ],
+    "vocabulary_size": 6000,
+    "train_zero_vectors": 66,
+    "validation_zero_vectors": 14,
+    "train_density": 0.006031
+  },
+  "fusion_feature_count": 6011,
+  "status": "passed"
+}

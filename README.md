@@ -746,3 +746,27 @@ python src/phase3_05_leakage_audit.py
 - `data/processed/phase3_model_reviews.csv`
 
 تقسیم محصولات ثابت بوده و مجموعه Test فقط برای ارزیابی نهایی آزمایش اصلی استفاده خواهد شد.
+
+### 11.4 Feature Engineering and Preprocessing
+
+در این مرحله ویژگی‌های ساختاریافته و متنی
+برای مدل‌سازی پیش‌بینانه آماده شدند.
+
+اجرای مراحل:
+
+```bash
+python src/phase3_06_structured_features.py
+python src/phase3_07_validate_preprocessing.py
+```
+
+خروجی‌های اصلی:
+
+- `data/processed/phase3_model_features.csv`
+- `reports/phase3/structured_feature_audit.json`
+- `reports/phase3/preprocessing_audit.json`
+
+در مجموع 11 ویژگی ساختاریافته و 6000 ویژگی
+متنی برای تنظیمات اولیه مدل‌سازی آماده شدند.
+
+پیش‌پردازش آماری فقط با داده آموزشی انجام شد
+و اعتبارسنجی پیش‌پردازش با موفقیت به پایان رسید.

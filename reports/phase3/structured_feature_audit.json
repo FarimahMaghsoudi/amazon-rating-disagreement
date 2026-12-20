@@ -1,0 +1,60 @@
+{
+  "output_reviews": 59590,
+  "output_products": 3000,
+  "feature_count": 11,
+  "products_without_metadata": 0,
+  "duplicate_metadata_records": {
+    "All_Beauty": 0,
+    "Health_and_Personal_Care": 0,
+    "Appliances": 0
+  },
+  "by_category": {
+    "All_Beauty": {
+      "products": 1000,
+      "products_with_metadata": 1000,
+      "products_missing_price": 737,
+      "missing_price_pct": 73.7
+    },
+    "Appliances": {
+      "products": 1000,
+      "products_with_metadata": 1000,
+      "products_missing_price": 308,
+      "missing_price_pct": 30.8
+    },
+    "Health_and_Personal_Care": {
+      "products": 1000,
+      "products_with_metadata": 1000,
+      "products_missing_price": 697,
+      "missing_price_pct": 69.7
+    }
+  },
+  "train_missing_values": {
+    "review_year": 0,
+    "review_month": 0,
+    "product_price": 24250,
+    "product_features_count": 0,
+    "product_description_word_count": 0,
+    "product_title_word_count": 0,
+    "verified_purchase_flag": 0,
+    "price_missing": 0,
+    "product_features_missing": 0,
+    "product_description_missing": 0,
+    "metadata_found": 0
+  },
+  "train_unique_values": {
+    "review_year": 21,
+    "review_month": 12,
+    "product_price": 541,
+    "product_features_count": 12,
+    "product_description_word_count": 247,
+    "product_title_word_count": 40,
+    "verified_purchase_flag": 2,
+    "price_missing": 2,
+    "product_features_missing": 2,
+    "product_description_missing": 2,
+    "metadata_found": 1
+  },
+  "imputation_fitted": false,
+  "scaling_fitted": false,
+  "input_reviews": 59590
+}
