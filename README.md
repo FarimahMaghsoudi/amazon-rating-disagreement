@@ -936,3 +936,29 @@ python src/phase3_15_bootstrap_uncertainty.py
 
 شواهد کافی برای برتری قطعی Fusion نسبت به
 Text-only در کل مجموعه آزمون مشاهده نشد.
+
+### 11.11 Systematic Error Analysis
+
+برای بررسی رفتار مدل‌ها، تحلیل عملکرد
+هر کلاس، ماتریس درهم‌ریختگی، جهت و شدت
+خطاها و تحلیل زیرگروه‌ها انجام شدند.
+
+اجرای مراحل:
+
+```bash
+python src/phase3_16_error_analysis.py
+python src/phase3_17_subgroup_errors.py
+```
+
+خروجی‌های اصلی:
+
+- `reports/phase3/per_class_metrics.csv`
+- `reports/phase3/error_summary.csv`
+- `reports/phase3/confusion_matrices.csv`
+- `reports/phase3/subgroup_error_metrics.csv`
+- `figures/phase3/confusion_matrix_comparison.png`
+- `figures/phase3/subgroup_error_comparison.png`
+
+نتایج نشان دادند نقدهای طولانی‌تر در نمونه
+آزمون با خطاهای شدیدتر و MAE بالاتر همراه
+بوده‌اند.
