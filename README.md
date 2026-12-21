@@ -962,3 +962,36 @@ python src/phase3_17_subgroup_errors.py
 نتایج نشان دادند نقدهای طولانی‌تر در نمونه
 آزمون با خطاهای شدیدتر و MAE بالاتر همراه
 بوده‌اند.
+
+### 11.12 Qualitative and Within-product Analysis
+
+برای تکمیل تحلیل سیستماتیک خطاها،
+نمونه‌های واقعی نقدها، بازنمایی اختلاف
+امتیاز درون محصول و تکرار یافته‌های
+Aspect-based فاز دوم بررسی شدند.
+
+اجرای مراحل:
+
+```bash
+python src/phase3_18_qualitative_errors.py
+python src/phase3_19_summarize_qualitative.py
+python src/phase3_20_within_product_disagreement.py
+python src/phase3_21_aspect_validation.py
+```
+
+اسکریپت نمونه‌گیری کیفی فقط در صورت نبود
+فایل نمونه اجرا می‌شود تا برچسب‌های موجود
+بازنویسی نشوند.
+
+خروجی‌های اصلی:
+
+- `reports/phase3/qualitative_annotations.csv`
+- `reports/phase3/qualitative_annotation_summary.csv`
+- `reports/phase3/within_product_summary.csv`
+- `reports/phase3/aspect_replication.csv`
+- `reports/phase3/aspect_error_summary.csv`
+- `figures/phase3/within_product_disagreement.png`
+- `figures/phase3/aspect_replication.png`
+
+جهت ارتباط 7 مورد از 9 Aspect فاز دوم
+در مجموعه مستقل فاز سوم تکرار شد.

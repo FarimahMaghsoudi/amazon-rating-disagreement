@@ -1,0 +1,8 @@
+annotation,correct,incorrect,total
+clear_sentiment,4,5,9
+mixed_sentiment,1,7,8
+ambiguous_sentiment,1,0,1
+context_or_negation,0,5,5
+text_rating_mismatch,0,1,1
+insufficient_information,0,0,0
+other_or_uncertain,0,0,0

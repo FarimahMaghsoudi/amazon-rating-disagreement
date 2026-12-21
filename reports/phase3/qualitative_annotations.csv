@@ -1,0 +1,25 @@
+case_id,annotation,annotation_note
+Q01,context_or_negation,عنوان دارای ساختار منفی مشروط است اما کاربردهای محصول با رضایت توصیف شده‌اند
+Q02,mixed_sentiment,به‌روزرسانی منفی پس از تجربه اولیه مثبت
+Q03,mixed_sentiment,مزیت محصول همراه با پیامد نامطلوب
+Q04,context_or_negation,استفاده از ساختار منفی برای توصیف ویژگی مثبت
+Q05,clear_sentiment,رضایت از محصول همراه با مشکل دسترسی به آن
+Q06,clear_sentiment,نارضایتی مشخص اما شدت امتیاز مبهم
+Q07,ambiguous_sentiment,عنوان خنثی همراه با انتقاد کوتاه
+Q08,clear_sentiment,رضایت واضح از سهولت استفاده
+Q09,context_or_negation,شرح خرابی قبلی همراه با تعمیر موفق
+Q10,text_rating_mismatch,پس گرفتن نظر مثبت اولیه با وجود امتیاز ثبت‌شده پنج
+Q11,mixed_sentiment,رضایت از استحکام همراه با نامناسب بودن اندازه
+Q12,clear_sentiment,شکایت آشکار از ناقص بودن سفارش
+Q13,clear_sentiment,رضایت از تعمیر موفق با وجود دشواری اولیه نصب
+Q14,mixed_sentiment,رضایت کلی همراه با انتقاد و اشاره مستقیم به امتیاز
+Q15,clear_sentiment,رضایت واضح از کیفیت و کاربرد
+Q16,mixed_sentiment,رضایت کلی همراه با محدودیت‌های استفاده
+Q17,context_or_negation,عبارت منفی اولیه در کنار تجربه نهایی مثبت
+Q18,clear_sentiment,بیان پیامد نامطلوب با ارجاع نسبتاً مبهم به محصول
+Q19,context_or_negation,ویژگی ظاهراً منفی برای کاربرد خاص مفید بوده است
+Q20,mixed_sentiment,رضایت از محصول و نارضایتی از بسته‌بندی
+Q21,mixed_sentiment,توصیف هم‌زمان مزایا و معایب
+Q22,mixed_sentiment,رضایت کلی همراه با انتقاد از بافت محصول
+Q23,clear_sentiment,متن منفی همراه با اشاره مستقیم به امتیاز
+Q24,clear_sentiment,رضایت واضح از محصول و قیمت
