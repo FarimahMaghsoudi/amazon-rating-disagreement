@@ -2,7 +2,7 @@
 
 **درس:** تحلیل داده — پاییز ۱۴۰۵  
 **پژوهشگر:** فریماه مقصودی  
-**وضعیت پروژه:** فاز اول — تعریف مسئله، ممیزی داده و تحلیل اکتشافی  
+**وضعیت پروژه:** فاز سوم تکمیل شده — مدل‌سازی پیش‌بینانه، ارزیابی و تحلیل اختلاف امتیاز کاربران
 **مسیر انتخابی:** مسیر ب، Amazon Reviews’23 (تحلیل چندمنبعی/چندوجهی)
 
 ## ۱. معرفی و سؤال پژوهش
@@ -911,7 +911,7 @@ python src/phase3_14_cross_category_evaluation.py
 ### 11.10 Bootstrap Uncertainty Analysis
 
 برای بررسی عدم قطعیت معیارهای ارزیابی،
-از Strapified Paired Product-level Bootstrap
+از Stratified Paired Product-level Bootstrap
 با 2000 تکرار و فاصله اطمینان 95 درصدی
 استفاده شد.
 
@@ -1055,3 +1055,9 @@ python -m pip install -r requirements-phase3.txt
 ```bash
 python -m pip check
 ```
+
+## گزارش نهایی فاز سوم
+
+- [گزارش نهایی فاز سوم (PDF)](reports/phase3.pdf)
+- [مقایسه نهایی مدل‌ها](reports/phase3/final_test_benchmark.csv)
+- [ممیزی بازتولیدپذیری](reports/phase3/reproducibility_audit.json)
