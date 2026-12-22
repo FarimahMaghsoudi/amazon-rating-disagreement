@@ -158,7 +158,7 @@ def plot_subgroups(results):
                     fontsize=9,
                     color="dimgray",
                 )
-                
+
     fig.tight_layout()
 
     fig.savefig(

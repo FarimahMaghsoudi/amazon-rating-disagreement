@@ -1,0 +1,11 @@
+# Phase 3 experimental environment
+# Python 3.12.2
+
+numpy==2.5.4
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+tqdm==4.70.1
+langdetect==1.0.9
+ipykernel==7.4.0

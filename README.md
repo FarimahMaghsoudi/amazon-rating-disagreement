@@ -1021,3 +1021,37 @@ python src/phase3_22_sensitivity_analysis.py
   به 0.4929 کاهش داد.
 - Macro-F1 مدل متنی روی کاربران مشاهده‌نشده برابر 0.5317 بود.
 - نتایج اصلی Benchmark و مدل منتخب بدون تغییر باقی ماندند.
+
+### 11.14. Reproducibility and Environment
+
+برای بررسی سازگاری داده‌ها، پیش‌بینی‌ها و معیارهای
+Benchmark نهایی:
+
+```bash
+python src/phase3_23_reproducibility_check.py
+```
+
+خروجی:
+
+- `reports/phase3/reproducibility_audit.json`
+
+تمام کنترل‌های سازگاری و معیارهای هشت مدل تأیید شدند.
+اجرای مجدد تحلیل حساسیت نیز خروجی یکسانی تولید کرد.
+
+محیط اجرای آزمایش‌ها:
+
+- Python 3.12.2
+- Windows
+- Random seed: 42
+
+نصب نسخه‌های اصلی مورد استفاده در فاز سوم:
+
+```bash
+python -m pip install -r requirements-phase3.txt
+```
+
+بررسی سازگاری وابستگی‌ها:
+
+```bash
+python -m pip check
+```

@@ -217,6 +217,6 @@ def run_logistic_benchmarks(train, validation):
 
     print("\nLogistic Regression comparison:")
     print(comparison.round(4).to_string())
-    
+
 if __name__ == "__main__":
     main()

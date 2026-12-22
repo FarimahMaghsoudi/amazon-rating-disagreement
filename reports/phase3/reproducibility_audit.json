@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "unique_review_ids": true,
+    "product_disjoint_splits": true,
+    "exploratory_products_excluded": true,
+    "unique_prediction_ids": true,
+    "test_predictions_complete": true,
+    "prediction_metadata_match": true,
+    "benchmark_metrics_match": true
+  },
+  "model_metric_checks": {
+    "fusion": true,
+    "text_only": true,
+    "lsa_logistic": true,
+    "lsa_random_forest": true,
+    "structured_only": true,
+    "structured_matched": true,
+    "fusion_matched": true,
+    "dummy": true
+  },
+  "total_reviews": 59590,
+  "total_products": 3000,
+  "test_reviews": 8943,
+  "models_checked": 8,
+  "status": "passed"
+}
